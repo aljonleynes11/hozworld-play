@@ -245,6 +245,7 @@ Punch icon (`assets/icons/skills/punch.png`, the Adventurer's basic attack; sour
 
 Trait line emblems (assets/icons/traits/*.png) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 Team line emblems (`assets/icons/traits/swordsman_vanguard.png`, `archer_huntmaster.png`, `mage_arcanist.png`, `priest_battle_cleric.png`, `thief_saboteur.png`; 2026-12-02, cut from `docs/design/icons/trait_sheet_25.png`, prompt in `docs/art_prompts/icons/traits.md`) - Generated with Microsoft Copilot (AI) for the project; Owned by the project
+Hexer line and Weakened icons (`assets/icons/traits/general_hexer.png`, `assets/icons/traits/general/general_hexer__*.png`, `assets/icons/status/weakened.png`; 2026-12-02, cut from `docs/design/icons/trait_sheet_25.png`) - Generated with Microsoft Copilot (AI) for the project; Owned by the project
 
 General trait icons (assets/icons/traits/general/*.png, assets/icons/traits/general_vitality.png, assets/icons/traits/general_wisdom.png; generated 2026-11-22, prompts in `docs/art_prompts/icons/traits.md`) - Generated with ChatGPT (AI), the project owner's own art; Owned by the project
 
