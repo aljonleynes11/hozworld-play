@@ -1073,11 +1073,11 @@
  },
  "base": {
   "m_cas": {
-   "hair": 159.0,
+   "hair": 159.1,
    "skin": 183.0,
    "jacket": 191.5,
    "shirt": 0.0,
-   "pants": 142.2,
+   "pants": 142.1,
    "shoes": 203.8
   },
   "m_adv": {
@@ -1089,12 +1089,12 @@
    "shoes": 83.9
   },
   "f_cas": {
-   "hair": 161.5,
-   "skin": 168.5,
+   "hair": 161.6,
+   "skin": 168.4,
    "jacket": 191.6,
    "shirt": 0.0,
-   "pants": 139.6,
-   "shoes": 117.2
+   "pants": 139.7,
+   "shoes": 117.3
   },
   "f_adv": {
    "hair": 0.0,
