@@ -122,6 +122,7 @@
 | Chitin Fields loading painting (`assets/ui/loading/simula_chitin.jpg`) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Simula Shore loading painting (`assets/ui/loading/simula_shore.jpg`) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Simula Strait loading painting (`assets/ui/loading/simula_strait.jpg`) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
+| Stepstone Fen loading painting (`assets/ui/loading/simula_stepstones.jpg`) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Sunscar Coast loading painting (`assets/ui/loading/sunscar_coast.jpg`) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Sunscar jump-route loading paintings (`assets/ui/loading/sunscar_hollow.jpg`, `sunscar_ember_cave.jpg`, `sunscar_ember_dunes.jpg`, `sunscar_ashfall.jpg`, `sunscar_sunken_vault.jpg`, made 2026-12-03 from `docs/art_prompts/maps/`) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
 | Push-puzzle boulder (`assets/decor/rocks/push_boulder.png`, its rolling strip `push_boulder_roll.png` turned from it by `tool/sprites/roll_sheet.py`, option C of `docs/art_prompts/props/push_boulder.md`, made 2026-12-03) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
