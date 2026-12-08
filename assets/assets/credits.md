@@ -125,6 +125,7 @@
 | Sunscar Coast loading painting (`assets/ui/loading_cdn/sunscar_coast.jpg`, CDN only since 2026-12-07) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Sunscar jump-route loading paintings (`assets/ui/loading_cdn/sunscar_hollow.jpg`, `sunscar_ember_cave.jpg`, `sunscar_ember_dunes.jpg`, `sunscar_ashfall.jpg`, `sunscar_sunken_vault.jpg`; CDN only since 2026-12-07; made 2026-12-03 from `docs/art_prompts/maps/`) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
 | Push-puzzle boulder (`assets/decor/rocks/push_boulder.png`, its rolling strip `push_boulder_roll.png` turned from it by `tool/sprites/roll_sheet.py`, option C of `docs/art_prompts/props/push_boulder.md`, made 2026-12-03) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
+| Push-cave room lever (`assets/decor/props/ember_lever_left.png` idle, `ember_lever_right.png` pulled; record `docs/art_prompts/props/ember_lever.md`, made 2026-12-08) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
 | Push hint marker (`assets/icons/markers/push.png`, option E of `docs/art_prompts/icons/push_marker.md` take 2, made 2026-12-03) | Generated with ChatGPT (AI), directed by the project; Owned by the project | Owned by the project |
 | Scorched Flats loading painting (`assets/ui/loading_cdn/sunscar_scorched.jpg`, CDN only since 2026-12-07) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Salt Pan loading painting (`assets/ui/loading_cdn/sunscar_saltpan.jpg`, CDN only since 2026-12-07) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
@@ -206,7 +207,7 @@ Hero layers (body, heads, hair, clothes in `assets/lpc/`): Universal LPC Sprites
 
 | Asset | Author | License |
 |---|---|---|
-| Codex mob thumbnails (`assets/icons/mobs/*.png`: bee, beetle, knight, mantis, orc_archer, orc_berserker, orc_grunt, orc_guard_captain, orc_shaman, orc_trainee, orc_warchief, orc_warrior, orc_whelp, orc_youngling, plant1-3, rat, skel, slime, small_worm, snake, weaver) | Project owner; source not recorded in the repo yet | to confirm |
+| Codex mob thumbnails (`assets/icons/mobs/*.png`: bee, beetle, king_slime, knight, mantis, orc_archer, orc_berserker, orc_grunt, orc_guard_captain, orc_shaman, orc_trainee, orc_warchief, orc_warrior, orc_whelp, orc_youngling, plant1-3, rat, skel, slime, small_worm, snake, weaver) | Project owner; source not recorded in the repo yet | to confirm |
 | HUD icons (`assets/ui/hud/action_points.png` in the dev skills panel, `assets/ui/hud/fight.png` and `assets/ui/hud/inspect.png` in the tap menu) | Project owner; source not recorded in the repo yet | to confirm |
 | Homesteader Wyn's voice lines (`assets/sfx/sfx/voice/wyn/`) | Project owner; recorded or generated for this project, the tool is not recorded | to confirm |
 
