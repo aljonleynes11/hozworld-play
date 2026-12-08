@@ -647,6 +647,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#dust-devil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dust Devil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ember-beetle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -882,6 +893,17 @@
     <span class="md-ellipsis">
       
         Rat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#salamander" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Salamander
       
     </span>
   </a>
@@ -1257,6 +1279,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#dust-devil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dust Devil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ember-beetle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1492,6 +1525,17 @@
     <span class="md-ellipsis">
       
         Rat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#salamander" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Salamander
       
     </span>
   </a>
@@ -2048,6 +2092,48 @@
 <li><img alt="" src="../img/item_shiny_carapace.png" width="32" /> Shiny Carapace x1 (5%)</li>
 </ul>
 <p>Spawns on: Simula Chitin Fields.</p>
+<h2 id="dust-devil">Dust Devil</h2>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>HP</th>
+<th>ATK</th>
+<th>MATK</th>
+<th>XP</th>
+<th>Element</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>90</td>
+<td>24</td>
+<td>4</td>
+<td>0</td>
+<td>82</td>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+</tr>
+</tbody>
+</table>
+<p>Shoves you a tile.</p>
+<p>Kit (first is the basic attack):</p>
+<ul>
+<li>Wraith Touch - cold touch<ul>
+<li>Effects: damage(3-5)</li>
+</ul>
+</li>
+<li>Shove - pushes 1<ul>
+<li>Effects: damage(2-3) · push(1, collide 0)</li>
+</ul>
+</li>
+</ul>
+<p>Drops:</p>
+<ul>
+<li>Linen Cloth x1-2 (70%)</li>
+<li><img alt="" src="../img/item_bone_shard.png" width="32" /> Bone Shard x1 (30%)</li>
+<li><img alt="" src="../img/item_cursed_sigil.png" width="32" /> Cursed Sigil x1 (5%)</li>
+</ul>
+<p>Spawns on: Ashfall Site.</p>
 <h2 id="ember-beetle">Ember Beetle</h2>
 <table>
 <thead>
@@ -3004,6 +3090,48 @@
 <li><img alt="" src="../img/item_gnawed_coin.png" width="32" /> Gnawed Coin x1 (5%)</li>
 </ul>
 <p>Spawns on: Simula Cave, Simula Frontier, Simula Scorched Edge.</p>
+<h2 id="salamander">Salamander</h2>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>HP</th>
+<th>ATK</th>
+<th>MATK</th>
+<th>XP</th>
+<th>Element</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>90</td>
+<td>30</td>
+<td>4</td>
+<td>0</td>
+<td>96</td>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+</tr>
+</tbody>
+</table>
+<p>Burns on a bite. Scuttles 3 tiles to reach you.</p>
+<p>Kit (first is the basic attack):</p>
+<ul>
+<li>Ember Bite - burns<ul>
+<li>Effects: damage(8-11) · status(<a href="../statuses/#burn">burn</a> 4x3, 35%)</li>
+</ul>
+</li>
+<li>Scuttle Rush - scuttles 3 tiles · cd 2<ul>
+<li>Effects: gap_close(3) · damage(3-5)</li>
+</ul>
+</li>
+</ul>
+<p>Drops:</p>
+<ul>
+<li><img alt="" src="../img/item_rough_hide.png" width="32" /> Rough Hide x1-2 (70%)</li>
+<li><img alt="" src="../img/item_shed_skin.png" width="32" /> Shed Skin x1 (30%)</li>
+<li><img alt="" src="../img/item_shiny_carapace.png" width="32" /> Shiny Carapace x1 (5%)</li>
+</ul>
+<p>Spawns on: Ashfall Site.</p>
 <h2 id="sand-scorpion">Sand Scorpion</h2>
 <table>
 <thead>
