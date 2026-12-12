@@ -36,6 +36,7 @@
 | Ground cobbles (`assets/tiles/px/ground_stone.png`; 2026-12-10) | Drawn by script by HozWorld (`tool/art/ground_fill.py`, procedural jittered Voronoi, no third-party source) | Owned by the project |
 | Sunscar Hollow's floor (`assets/tiles/px/ground_hollow_sand.png`, `ground_hollow_flags.png`; 2026-12-10) | Drawn by script by HozWorld (`tool/art/ground_fill.py`: periodic noise sand and a jittered Voronoi flagstone, no third-party source) | Owned by the project |
 | Ground tufts (`assets/tiles/px/ground_tufts.png`; 2026-12-10) | Recoloured by HozWorld's `tool/art/ground_fill.py` from HozWorld's PixelLab `landing_grass_dirt.png` (the PixelLab ground tiles row above; same terms) | PixelLab terms for paid-plan output; commercial use to confirm in PixelLab's terms before release |
+| Water edge fills (`assets/tiles/px/we_shallow.png`, `we_body.png`, `we_sand.png`; 2026-12-12, owner picks B for the river and A for the homestead Pond) | Quilted by HozWorld's `tool/art/water_edge_fills.py` from HozWorld's PixelLab sheets `water_sand.png`, `deep_shallow.png` and `grass_sand.png` (the PixelLab ground tiles rows above; same terms) | PixelLab terms for paid-plan output; commercial use to confirm in PixelLab's terms before release |
 | PixelLab Ashlands cinder patches (`assets/tiles/px/orc_earth_cinder.png`) | Made by HozWorld with PixelLab (pixellab.ai) on the owner's paid plan, from its top-down tileset generator; source `workbuddy/ashlands_tiles/D/`; notes in `docs/design/ART_PIXELLAB.md` | PixelLab terms for paid-plan output; commercial use to confirm in PixelLab's terms before release |
 | Wild hunt animals (`assets/sprites/animals/{hare,grouse,fox,deer,boar}_walk.png`, walk sheets; the hare is also the Meadow's ambient critter) | CraftPix.net, "Free Top-Down Hunt Animals Pixel Sprite Pack" · https://craftpix.net/freebies/free-top-down-hunt-animals-pixel-sprite-pack/ | Craftpix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
 | Bonfire (`assets/sprites/props/bonfire.png`, 8-frame campfire strip) | User-provided, source and licence to confirm | Unknown until confirmed |
@@ -76,7 +77,7 @@
 | Melee slashes (`assets/vfx/warrior/slash_1..5.png`, `assets/vfx/rogue/slash_1..5.png`) | Frostwindz — "Pixel Art Animations - Warrior" and "Pixel Art VFX - Rogue" · https://frostwindz.itch.io/ | Frostwindz asset licence: commercial use and modification allowed, no redistribution or resale of the assets, no AI training; attribution not required (credited anyway) |
 | Portal (`assets/vfx/portal/portal.png`) | Frostwindz — "Pixel Art Animated Portal" · https://frostwindz.itch.io/ | Frostwindz asset licence: commercial use and modification allowed, no redistribution or resale, no AI training; attribution not required (credited anyway) |
 | Magic circles (`assets/vfx/magic_circles/`: `heal_seal_build`, `magic_seal_build`, `magic_seal_loop`, `hit_spark`) | a small, smart potato — "Pixel Magic Circles" · https://a-small-smart-potato.itch.io | free for use in commercial games, modify freely; no reselling or redistributing the assets themselves; credit not required (credited anyway) |
-| Meteor fall (`assets/vfx/misc/meteor_fall.png`) | Tiny Speck, "Meteor (Glitch)" — https://opengameart.org/content/meteor-glitch · pixelated for HozWorld | CC0 |
+| Meteor fall (`assets/vfx/misc/meteor_fall.png`) | Tiny Speck (Glitch art; mash-up by OpenGameArt user Esthar), "Meteor (Glitch)" — https://opengameart.org/content/meteor-glitch · pixelated for HozWorld | CC0 |
 | Whirlwind slash (`assets/vfx/slash/vfx_slash_whirlwind.png`, 10 frames packed at 64 px) | CraftPix.net, "Free Slash Sprite Cartoon Effects" · https://craftpix.net/freebies/free-slash-sprite-cartoon-effects-for-games/ | Craftpix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
 | Arrow Rain particle (`assets/vfx/arrow/vfx_arrow_rain.png`, 2 frames at 48 px) | Arrow-Rain pack supplied by the project owner; original author unknown (its `sound sources.txt` credits only the two sounds) | **to confirm** — do not publish until the source and licence are known |
 | Magic VFX (`assets/vfx/misc/vfx_fireball`, `assets/vfx/arrow/vfx_arrow_fire`, `vfx_arrow_water`: packed strips) | CraftPix.net, "Free Water and Fire Magic Sprite Vector Pack" · https://craftpix.net/freebies/free-water-and-fire-magic-sprite-vector-pack/ | Craftpix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
@@ -173,7 +174,7 @@ Hero layers (body, heads, hair, clothes in `assets/lpc/`): Universal LPC Sprites
 
 | Icons | Author | License |
 |---|---|---|
-| Weapon / spell / item icons (`bow`, `staff`, `dagger`, `sword`, `ice`, `bolt`, `poison`, `shadow`, `charge`, `bash`, `eye`, `mirror`, `scroll`, `book`, `leaf`, `clock`, `agate`, `bone`) | Henrique Lazarini (7Soul1), "496 pixel art icons for medieval/fantasy RPG" | CC0 (public domain) · https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg |
+| Weapon / spell / item icons (`bow`, `staff`, `dagger`, `sword`, `ice`, `bolt`, `poison`, `shadow`, `charge`, `bash`, `eye`, `mirror`, `scroll`, `book`, `leaf`, `clock`, `agate`, `bone`) | Henrique Lazarini (7Soul1), "496 pixel art icons for medieval/fantasy RPG" (repack by OpenGameArt user gnola14 of his 420-icon set and two expansions) | CC0 (public domain) · https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg |
 | Generic UI symbols (`heart`, `close`, `menu`, `dice`, `rotate_l`, `rotate_r`, `arrow`, `skull`, `trophy`, `boot`) | Drawn for this project (HozWorld) | CC0 (public domain) |
 | Monster and material loot icons (`assets/icons/loot/*`: slime, beetle, bone, insect, plant and orc drops) | CraftPix.net, "Free RPG Loot Icons Pixel Art" · https://craftpix.net/freebies/ | CraftPix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
 | Monster and material loot icons (`assets/icons/loot/*`: undead drops) | CraftPix.net, "Free Undead Loot Pixel Art Icons" · https://craftpix.net/freebies/ | CraftPix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
@@ -221,7 +222,7 @@ Hero layers (body, heads, hair, clothes in `assets/lpc/`): Universal LPC Sprites
 | Font | Author | License |
 |---|---|---|
 | IBM Plex Mono | IBM (Mike Abbink, Bold Monday) | SIL Open Font License 1.1 (`assets/fonts/ofl_ibm_plex_mono.txt`) |
-| Pixelify Sans | Stefie Justprince | SIL Open Font License 1.1 (`assets/fonts/ofl_pixelify_sans.txt`) |
+| Carlito | The Carlito Project Authors (Łukasz Dziedzic) | SIL Open Font License 1.1 (`assets/fonts/ofl_carlito.txt`), Google Fonts · https://github.com/google/fonts/tree/main/ofl/carlito |
 | Lilita One | Juan Montoreano | SIL Open Font License 1.1 (`assets/fonts/ofl_lilita_one.txt`), Google Fonts |
 
 ## Owner-supplied (source to confirm)
@@ -246,7 +247,7 @@ Keep this file, and the credit line in the game, with any copy you ship.
 - **Sea crossing music** (`assets/sfx/music_cdn/simula_sea_crossing.ogg`, strait) by Treblo; source URL and licence **to confirm, do not publish until known** (file supplied by the project owner, 2026-11-24).
 - **Desert island music** "Journey Across the Twelve" (album "Tactical Maneuvers", `assets/sfx/music_cdn/sunscar_desert.ogg`, sunscar / scorched / saltpan) by Treblo; source URL and licence **to confirm, do not publish until known** (file supplied by the project owner, 2026-11-27; replaces the 2026-11-24 track, now in asset_stash).
 - **Sunscar Hollow music** (`assets/sfx/music_cdn/sunscar_hollow.ogg`, hollow) by Treblo; source URL and licence **to confirm, do not publish until known** (file supplied by the project owner, 2026-11-24).
-- **Orc map music, "Knight Templar"** (`assets/sfx/music_cdn/orc_knight_templar.ogg`, eastgate (the Frontier) / ashlands / orc_whelps / orc_warcamp / orc_fortress): https://opengameart.org/content/knight-templar-0 ; author and licence **to confirm, do not publish until known** (file supplied by the project owner, 2026-11-12).
+- **Orc map music, "Knight Templar"** (`assets/sfx/music_cdn/orc_knight_templar.ogg`, eastgate (the Frontier) / ashlands / orc_whelps / orc_warcamp / orc_fortress): https://opengameart.org/content/knight-templar-0 ; author iamoneabe (OpenGameArt), CC0 per the page (confirmed 2026-12-12; file supplied by the project owner, 2026-11-12).
 - **Super Dialogue Audio Pack V1** (NPC voices, `assets/sfx/sfx/voice/greeting/` and `assets/sfx/sfx/voice/misc/`) by Dillon Becker (dillonbecker.com), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Voices by Alex Brodie, Ian Lampert, Sean Lenhart, Karen Cenon, Meghan Christian. Changes: converted to mono OGG; pitch-shifted in game per NPC.
 
 | Asset | Author | License |
@@ -281,7 +282,7 @@ Keep this file, and the credit line in the game, with any copy you ship.
 | Asset | Author | License |
 |---|---|---|
 | Cow (`cow_walk.png`) | Daniel Eddeland (daneeklu), "LPC style farm animals" · https://opengameart.org/content/lpc-style-farm-animals | CC-BY 3.0 (page also lists GPL 2.0) |
-| Village hen (`village_hen_{idle,walk,eat}.png`; rendered to 2D by HozWorld, `tool/art/animal_render.py`) | Čestmír Dammer, "Chicken (animated)" (OpenGameArt user snabisch) · https://opengameart.org/content/chicken-animated | CC0 |
+| Village hen (`village_hen_{idle,walk,eat}.png`; rendered to 2D by HozWorld, `tool/art/animal_render.py`) | Čestmír Dammer, "Chicken (animated)" (OpenGameArt user CDmir; collaborator TinyWorlds) · https://opengameart.org/content/chicken-animated | CC0 |
 | Village sheep (`village_sheep_{idle,walk}.png`; wool toned to cream, rendered by HozWorld) | Quaternius, "LowPoly Animated Farm Animal Pack" · https://opengameart.org/content/lowpoly-animated-farm-animal-pack | CC0 |
 | Village dog (`village_dog_{idle,walk,eat}.png`; rendered by HozWorld) | Quaternius, "Animated Animal Pack" (Shiba Inu) · https://poly.pizza/bundle/Animated-Animal-Pack-ILAPXeUYiS | CC0 |
 | Village cat (`village_cat_{idle,walk}.png`; coloured ginger, rendered by HozWorld) | Quaternius, "Animated Animales Low Poly" (Animal Pack Vol.2) · https://opengameart.org/content/animated-animales-low-poly | CC0 |
