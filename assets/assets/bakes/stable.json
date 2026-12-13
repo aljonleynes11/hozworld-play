@@ -6,5 +6,22 @@
     "village",
     "riverlands"
   ],
+  "cdn_maps": [
+    "stepstones",
+    "eastgate",
+    "ashlands",
+    "orc_whelps",
+    "orc_warcamp",
+    "orc_fortress",
+    "chitin",
+    "shore",
+    "strait",
+    "sunscar",
+    "scorched",
+    "saltpan",
+    "hollow",
+    "ember_dunes",
+    "ashfall"
+  ],
   "paint_code": "07d99cd6bf519238"
 }
