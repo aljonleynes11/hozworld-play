@@ -2,7 +2,9 @@
   "maps": [
     "cave",
     "landing",
+    "meadow",
+    "village",
     "riverlands"
   ],
-  "paint_code": "8999093b5eb100dd"
+  "paint_code": "07d99cd6bf519238"
 }
