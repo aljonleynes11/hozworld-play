@@ -2142,7 +2142,7 @@
 <td>5</td>
 <td>0</td>
 <td>108</td>
-<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
 <td>Insect</td>
 </tr>
 </tbody>
@@ -2159,7 +2159,7 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
 <td>Brute</td>
 <td>Borer Bite, Sand Spit</td>
 </tr>
@@ -4052,7 +4052,7 @@
 <td>4</td>
 <td>0</td>
 <td>76</td>
-<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
 <td>Insect</td>
 </tr>
 </tbody>
@@ -4070,6 +4070,16 @@
 <tbody>
 <tr>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Scarab Bite, Scuttle Rush, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Scarab Bite, Scuttle Rush, Shell Up</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
 <td>Skirmisher</td>
 <td>Scarab Bite, Scuttle Rush</td>
 </tr>
@@ -4083,6 +4093,14 @@
 </li>
 <li>Scuttle Rush - scuttles 3 tiles · cd 2<ul>
 <li>Effects: gap_close(3) · damage(3-5)</li>
+</ul>
+</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Shell Up - self guard<ul>
+<li>Effects: status(<a href="../statuses/#guarded">guarded</a>, self)</li>
 </ul>
 </li>
 </ul>
