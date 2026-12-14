@@ -1714,7 +1714,7 @@
 
 
 <h1 id="monsters-and-bosses">Monsters and bosses</h1>
-<p>Bosses are marked <strong>BOSS</strong>. HP, ATK and MATK are the base def before size tiers.</p>
+<p>Bosses are marked <strong>BOSS</strong>. HP, ATK and MATK are the base def before size tiers. A monster's race and the element it rolls pick its role, and the role brings its kit (one row per role).</p>
 <h2 id="bee">Bee</h2>
 <table>
 <thead>
@@ -1725,6 +1725,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -1735,11 +1736,29 @@
 <td>0</td>
 <td>16</td>
 <td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Sting can poison (30%). Buzzes away after a hit.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Sting, Buzz Off</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Sting - poison 30%<ul>
 <li>Effects: damage(4-6) · status(<a href="../statuses/#poison">poison</a> 4x2, 30%)</li>
@@ -1764,21 +1783,50 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>34</td>
+<td>31</td>
 <td>4</td>
 <td>0</td>
 <td>15</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Venom Bite poisons for 3 turns</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Venom Bite, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Venom Bite, Reflect</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Venom Bite, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Venom Bite - poison 75%<ul>
 <li>Effects: damage(5-7) · status(<a href="../statuses/#poison">poison</a> 6x3, 75%)</li>
@@ -1788,6 +1836,11 @@
 <li>Effects: status(<a href="../statuses/#reflect">reflect</a>, self)</li>
 </ul>
 </li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -1806,6 +1859,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -1816,11 +1870,29 @@
 <td>0</td>
 <td>50</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Undead</td>
 </tr>
 </tbody>
 </table>
 <p>Guards the way to the Riverlands. Poisons, stuns with its shield, chills your AP, mends its bones.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Guardian</td>
+<td>Rusty Blade, Shield Bash, Dread Roar, Bone Mend</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Rusty Blade - poisons<ul>
 <li>Effects: damage(5-7) · status(<a href="../statuses/#poison">poison</a> 3x2, 40%)</li>
@@ -1859,6 +1931,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -1869,11 +1942,29 @@
 <td>0</td>
 <td>0</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Plant</td>
 </tr>
 </tbody>
 </table>
 <p>Bites and pins (50%).</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Mystic</td>
+<td>Bramble Bite</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Bramble Bite - pins<ul>
 <li>Effects: damage(4-6) · status(<a href="../statuses/#rooted">rooted</a>, 50%)</li>
@@ -1891,21 +1982,50 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>90</td>
-<td>46</td>
+<td>41</td>
 <td>5</td>
 <td>0</td>
 <td>105</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
-<p>Shell Up hardens it for 2 turns.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Heavy claws on a hard shell.</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Claw Snap, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Claw Snap, Shell Up</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Claw Snap, Scuttle Rush</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Claw Snap - heavy claw<ul>
 <li>Effects: damage(7-10)</li>
@@ -1913,6 +2033,14 @@
 </li>
 <li>Shell Up - self guard<ul>
 <li>Effects: status(<a href="../statuses/#guarded">guarded</a>, self)</li>
+</ul>
+</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Scuttle Rush - scuttles 3 tiles · cd 2<ul>
+<li>Effects: gap_close(3) · damage(3-5)</li>
 </ul>
 </li>
 </ul>
@@ -1933,6 +2061,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -1943,11 +2072,34 @@
 <td>0</td>
 <td>82</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Beast</td>
 </tr>
 </tbody>
 </table>
 <p>Carrion Dive closes 3 tiles and strikes.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Peck, Carrion Dive, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Peck, Carrion Dive</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Peck - beak<ul>
 <li>Effects: damage(4-6)</li>
@@ -1955,6 +2107,10 @@
 </li>
 <li>Carrion Dive - dives 3 tiles · cd 3<ul>
 <li>Effects: gap_close(3) · damage(7-10)</li>
+</ul>
+</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
 </ul>
 </li>
 </ul>
@@ -1976,6 +2132,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -1986,11 +2143,29 @@
 <td>0</td>
 <td>108</td>
 <td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Borer Bite hits hard; Sand Spit from 2–4 tiles.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Borer Bite, Sand Spit</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Borer Bite - heavy maw<ul>
 <li>Effects: damage(9-12)</li>
@@ -2018,6 +2193,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2028,11 +2204,49 @@
 <td>0</td>
 <td>105</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Undead</td>
 </tr>
 </tbody>
 </table>
-<p>Binding Wraps costs you 1 MP next turn.</p>
-<p>Kit (first is the basic attack):</p>
+<p>A slow wall of bandages; its swipe hits hard.</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Caster</td>
+<td>Wrapping Swipe, Sand Shroud, Sand Spit</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Guardian</td>
+<td>Wrapping Swipe, Binding Wraps</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Wrapping Swipe, Binding Wraps, Quick Mend</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Wrapping Swipe, Binding Wraps, Scurry</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Wrapping Swipe, Feral Rage</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Wrapping Swipe - heavy swipe<ul>
 <li>Effects: damage(6-8)</li>
@@ -2042,6 +2256,23 @@
 <li>Effects: damage(3-5) · status(<a href="../statuses/#sticky">sticky</a>)</li>
 </ul>
 </li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Sand Shroud - pins 2 turns · cd 3<ul>
+<li>Effects: damage(3-5) · status(<a href="../statuses/#rooted">rooted</a>)</li>
+</ul>
+</li>
+<li>Sand Spit - range 2–4 · cd 2<ul>
+<li>Effects: damage(3-5)</li>
+</ul>
+</li>
+<li>Quick Mend - heals an ally once<ul>
+<li>Effects: heal(15%)</li>
+</ul>
+</li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -2060,6 +2291,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2070,11 +2302,29 @@
 <td>6</td>
 <td>84</td>
 <td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Webs you from 2–4 tiles; 50% to root.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Caster</td>
+<td>Dusk Web, Dusk Fang</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Dusk Web - roots · range 2–4<ul>
 <li>Effects: damage(6-9) · status(<a href="../statuses/#rooted">rooted</a>, 50%)</li>
@@ -2102,21 +2352,50 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>90</td>
-<td>24</td>
+<td>22</td>
 <td>4</td>
 <td>0</td>
 <td>82</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Spirit</td>
 </tr>
 </tbody>
 </table>
 <p>Shoves you a tile.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Caster</td>
+<td>Wraith Touch, Sand Spit, Shove</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Wraith Touch, Shove, Quick Mend</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Wraith Touch, Shove</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Wraith Touch - cold touch<ul>
 <li>Effects: damage(3-5)</li>
@@ -2124,6 +2403,14 @@
 </li>
 <li>Shove - pushes 1<ul>
 <li>Effects: damage(2-3) · push(1, collide 0)</li>
+</ul>
+</li>
+<li>Sand Spit - range 2–4 · cd 2<ul>
+<li>Effects: damage(3-5)</li>
+</ul>
+</li>
+<li>Quick Mend - heals an ally once<ul>
+<li>Effects: heal(15%)</li>
 </ul>
 </li>
 </ul>
@@ -2144,6 +2431,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2154,11 +2442,29 @@
 <td>0</td>
 <td>78</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Ember Bite burns. Shell Up when hurt.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Ember Bite, Shell Up</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Ember Bite - burns<ul>
 <li>Effects: damage(8-11) · status(<a href="../statuses/#burn">burn</a> 4x3, 35%)</li>
@@ -2186,6 +2492,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2196,11 +2503,29 @@
 <td>0</td>
 <td>80</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Its cut can burn you for 3 turns.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Skirmisher</td>
+<td>Ember Scythe, Scythe Flurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Ember Scythe - burns<ul>
 <li>Effects: damage(6-8) · status(<a href="../statuses/#burn">burn</a> 4x3, 35%)</li>
@@ -2228,6 +2553,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2238,11 +2564,29 @@
 <td>6</td>
 <td>78</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Webs you from 2–4 tiles; 50% to root.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Caster</td>
+<td>Ember Web, Ember Fang</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Ember Web - roots · range 2–4<ul>
 <li>Effects: damage(6-9) · status(<a href="../statuses/#rooted">rooted</a>, 50%)</li>
@@ -2270,6 +2614,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2280,11 +2625,29 @@
 <td>0</td>
 <td>84</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Frost Bite can root you for a turn. Thick shell.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Frost Bite, Shell Up</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Frost Bite - roots<ul>
 <li>Effects: damage(8-11) · status(<a href="../statuses/#rooted">rooted</a>, 45%)</li>
@@ -2312,6 +2675,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2322,11 +2686,29 @@
 <td>0</td>
 <td>82</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Its cut can root you in place.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Skirmisher</td>
+<td>Frost Scythe, Scythe Flurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Frost Scythe - roots<ul>
 <li>Effects: damage(6-8) · status(<a href="../statuses/#rooted">rooted</a>, 40%)</li>
@@ -2354,6 +2736,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2364,11 +2747,29 @@
 <td>6</td>
 <td>78</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Webs you from 2–4 tiles; 50% to root.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Caster</td>
+<td>Frost Web, Frost Fang</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Frost Web - roots · range 2–4<ul>
 <li>Effects: damage(6-9) · status(<a href="../statuses/#rooted">rooted</a>, 50%)</li>
@@ -2396,6 +2797,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2406,11 +2808,29 @@
 <td>0</td>
 <td>88</td>
 <td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Dodges most swings; its cut hits harder.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Gale Scythe, Scythe Flurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Gale Scythe - fast cut<ul>
 <li>Effects: damage(7-9)</li>
@@ -2438,6 +2858,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2448,11 +2869,29 @@
 <td>0</td>
 <td>80</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Slime</td>
 </tr>
 </tbody>
 </table>
 <p>Guards the cave mouth. Slam makes you sticky. Back after 5 min.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Royal Slam, Summon Slimelet</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Royal Slam - area · sticky<ul>
 <li>Effects: around(1)</li>
@@ -2483,6 +2922,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2493,11 +2933,29 @@
 <td>0</td>
 <td>160</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Plant</td>
 </tr>
 </tbody>
 </table>
 <p>Guards the bridge. Chomp, Vine Lash, Thorn Spit and Pollen Burst; grows Thorn, Bramble or Pollen Sprouts. Back after 5 min.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Caster</td>
+<td>Chomp, Vine Lash, Thorn Spit, Pollen Burst, Overgrowth</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Chomp - heavy bite<ul>
 <li>Effects: damage(10-14)</li>
@@ -2539,6 +2997,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2549,11 +3008,34 @@
 <td>0</td>
 <td>96</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Beast</td>
 </tr>
 </tbody>
 </table>
 <p>Lurker Ambush closes 2 tiles.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Lurker Bite, Lurker Ambush</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Lurker Bite, Lurker Ambush, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Lurker Bite - quick bite<ul>
 <li>Effects: damage(7-9)</li>
@@ -2563,6 +3045,7 @@
 <li>Effects: gap_close(2) · damage(8-10)</li>
 </ul>
 </li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -2581,6 +3064,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2591,11 +3075,29 @@
 <td>0</td>
 <td>28</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Keeps its distance and shoots from 2 to 6 tiles. Pins with a shot to the foot.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Ranger</td>
+<td>Arrow, Orc Pinning Shot</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Arrow - bow<ul>
 <li>Effects: damage(4-6)</li>
@@ -2623,6 +3125,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2633,11 +3136,29 @@
 <td>0</td>
 <td>40</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Charges in. Works itself into a rage below half HP.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Frenzy Slash, Blood Rage</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Frenzy Slash - big hits<ul>
 <li>Effects: damage(6-9)</li>
@@ -2666,6 +3187,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2676,11 +3198,29 @@
 <td>0</td>
 <td>26</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Holds a spear at arm length. Jabs from 2 tiles, then shoves.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Spear Thrust, Shove</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Spear Thrust - reach 2<ul>
 <li>Effects: damage(4-6)</li>
@@ -2709,6 +3249,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2719,11 +3260,29 @@
 <td>0</td>
 <td>70</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Elite. Shield bash can stun. Rallies its orcs and plants spears around itself.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Guardian</td>
+<td>Captain Shield Bash, Rally, Spear Wall</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Captain Shield Bash - stuns<ul>
 <li>Effects: damage(6-8) · status(<a href="../statuses/#stunned">stunned</a>, 35%)</li>
@@ -2757,6 +3316,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2767,11 +3327,29 @@
 <td>6</td>
 <td>32</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Heals hurt orcs with Mend, chants for +damage, and hexes from range.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Mystic</td>
+<td>Hex Bolt, Mend, War Chant</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Hex Bolt - hex<ul>
 <li>Effects: damage(6-8)</li>
@@ -2803,21 +3381,40 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>50</td>
-<td>55</td>
+<td>17</td>
 <td>4</td>
 <td>0</td>
 <td>24</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Fresh from the warcamp drills, dagger in hand.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Dagger Slash, Shove</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Dagger Slash - dagger<ul>
 <li>Effects: damage(4-6)</li>
@@ -2845,6 +3442,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2855,11 +3453,29 @@
 <td>0</td>
 <td>300</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Leads his horde: two shamans, two archers, two grunts. War Cry saps AP, Ground Slam is telegraphed, and he enrages below 40%.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Warchief's Spear, War Cry, Ground Slam, Enrage</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Warchief's Spear - heavy spear<ul>
 <li>Effects: damage(10-14)</li>
@@ -2897,6 +3513,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -2907,11 +3524,29 @@
 <td>0</td>
 <td>44</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>Lunges 2 tiles with a spear, cleaves a line, and raises its guard.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Guardian</td>
+<td>Spear Lunge, Cleaving Thrust, Guard Up</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Spear Lunge - closes 2<ul>
 <li>Effects: gap_close(2) · damage(4-6)</li>
@@ -2944,21 +3579,40 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>44</td>
-<td>40</td>
+<td>14</td>
 <td>3</td>
 <td>0</td>
 <td>14</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>A small, fearless biter. Never runs.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Whelp Bite, Tantrum</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Whelp Bite - bite<ul>
 <li>Effects: damage(3-5)</li>
@@ -2986,21 +3640,40 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>48</td>
-<td>50</td>
+<td>17</td>
 <td>4</td>
 <td>0</td>
 <td>18</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Orc</td>
 </tr>
 </tbody>
 </table>
 <p>A dagger in its fist and a loud mouth. Stabs and jeers.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Stab, Cry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Stab - poisons<ul>
 <li>Effects: damage(4-6) · status(<a href="../statuses/#poison">poison</a> 3x2, 35%)</li>
@@ -3029,6 +3702,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3039,11 +3713,29 @@
 <td>0</td>
 <td>0</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Plant</td>
 </tr>
 </tbody>
 </table>
 <p>Puffs poison pollen from range.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Mystic</td>
+<td>Pollen Puff</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Pollen Puff - poisons<ul>
 <li>Effects: damage(2-3) · status(<a href="../statuses/#poison">poison</a> 3x2, 60%)</li>
@@ -3061,6 +3753,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3071,17 +3764,44 @@
 <td>0</td>
 <td>14</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Beast</td>
 </tr>
 </tbody>
 </table>
 <p>Gnaw can poison (20%)</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Gnaw, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Gnaw, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Gnaw - poison 20%<ul>
 <li>Effects: damage(2-4) · status(<a href="../statuses/#poison">poison</a> 2x2, 20%)</li>
 </ul>
 </li>
-<li>Scurry - step back after Gnaw</li>
+<li>Scurry - step back after a hit</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3100,6 +3820,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3110,11 +3831,34 @@
 <td>0</td>
 <td>96</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Beast</td>
 </tr>
 </tbody>
 </table>
 <p>Burns on a bite. Scuttles 3 tiles to reach you.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Ember Bite, Scuttle Rush</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Ember Bite, Scuttle Rush, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Ember Bite - burns<ul>
 <li>Effects: damage(8-11) · status(<a href="../statuses/#burn">burn</a> 4x3, 35%)</li>
@@ -3124,6 +3868,7 @@
 <li>Effects: gap_close(3) · damage(3-5)</li>
 </ul>
 </li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3142,6 +3887,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3152,11 +3898,39 @@
 <td>0</td>
 <td>88</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
-<p>Venom Sting poisons for 3 turns.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Pincers, a venomous sting or a hard shell.</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Pincer, Venom Sting, Feral Rage</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Pincer, Shell Up</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Pincer, Venom Sting</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Pincer - claw<ul>
 <li>Effects: damage(6-9)</li>
@@ -3164,6 +3938,14 @@
 </li>
 <li>Venom Sting - poisons 70%<ul>
 <li>Effects: damage(4-6) · status(<a href="../statuses/#poison">poison</a> 7x3, 70%)</li>
+</ul>
+</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Shell Up - self guard<ul>
+<li>Effects: status(<a href="../statuses/#guarded">guarded</a>, self)</li>
 </ul>
 </li>
 </ul>
@@ -3184,6 +3966,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3194,11 +3977,39 @@
 <td>5</td>
 <td>90</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Spirit</td>
 </tr>
 </tbody>
 </table>
 <p>Sand Shroud pins you from 2–5 tiles.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Caster</td>
+<td>Wraith Touch, Sand Shroud</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Wraith Touch, Sand Shroud, Quick Mend</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Wraith Touch, Sand Shroud, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Wraith Touch - cold touch<ul>
 <li>Effects: damage(3-5)</li>
@@ -3208,6 +4019,11 @@
 <li>Effects: damage(3-5) · status(<a href="../statuses/#rooted">rooted</a>)</li>
 </ul>
 </li>
+<li>Quick Mend - heals an ally once<ul>
+<li>Effects: heal(15%)</li>
+</ul>
+</li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3226,6 +4042,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3236,11 +4053,29 @@
 <td>0</td>
 <td>76</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Scuttle Rush closes 3 tiles.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Skirmisher</td>
+<td>Scarab Bite, Scuttle Rush</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Scarab Bite - quick bite<ul>
 <li>Effects: damage(5-7)</li>
@@ -3268,6 +4103,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3278,11 +4114,49 @@
 <td>0</td>
 <td>25</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Undead</td>
 </tr>
 </tbody>
 </table>
 <p>Attacks on sight within 3 tiles</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Caster</td>
+<td>Hex Bolt, Bone Slash</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Guardian</td>
+<td>Bone Slash, Bone Mend</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Bone Slash, Rattle, Quick Mend</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Bone Slash, Rattle</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Bone Slash, Feral Rage</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Bone Slash - heavy hit<ul>
 <li>Effects: damage(8-11)</li>
@@ -3290,6 +4164,22 @@
 </li>
 <li>Rattle - −1 AP adjacent · cd 3<ul>
 <li>Effects: nearby(r1: <a href="../statuses/#rattled">rattled</a>)</li>
+</ul>
+</li>
+<li>Feral Rage - rages when hurt<ul>
+<li>Effects: status(<a href="../statuses/#blessed">blessed</a>, self)</li>
+</ul>
+</li>
+<li>Hex Bolt - hex<ul>
+<li>Effects: damage(6-8)</li>
+</ul>
+</li>
+<li>Bone Mend - self-heal<ul>
+<li>Effects: heal(10%)</li>
+</ul>
+</li>
+<li>Quick Mend - heals an ally once<ul>
+<li>Effects: heal(15%)</li>
 </ul>
 </li>
 </ul>
@@ -3310,6 +4200,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3320,11 +4211,39 @@
 <td>0</td>
 <td>10</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Slime</td>
 </tr>
 </tbody>
 </table>
 <p>Slam makes you sticky: −1 MP next turn</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Slam, Split Goo</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Slam, Goo Snare, Ooze Boost</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Slam, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Slam - Sticky<ul>
 <li>Effects: damage(5-7) · status(<a href="../statuses/#sticky">sticky</a>)</li>
@@ -3334,6 +4253,15 @@
 <li>Effects: heal(20%)</li>
 </ul>
 </li>
+<li>Goo Snare - −1 MP<ul>
+<li>Effects: status(<a href="../statuses/#snared">snared</a>)</li>
+</ul>
+</li>
+<li>Ooze Boost - ally +1 MP<ul>
+<li>Effects: status(<a href="../statuses/#mpBoost">mpBoost</a>)</li>
+</ul>
+</li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3352,6 +4280,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3362,11 +4291,39 @@
 <td>0</td>
 <td>8</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Slime</td>
 </tr>
 </tbody>
 </table>
-<p>Support: snare a hero's MP or boost an ally</p>
-<p>Kit (first is the basic attack):</p>
+<p>Nibbles; snares an enemy's MP or boosts an ally</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Brute</td>
+<td>Nibble, Ooze Boost, Goo Snare</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Mystic</td>
+<td>Nibble, Ooze Boost, Goo Snare</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Skirmisher</td>
+<td>Nibble, Ooze Boost, Goo Snare</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Nibble - light bite<ul>
 <li>Effects: damage(3-4)</li>
@@ -3399,21 +4356,50 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>5</td>
-<td>28</td>
+<td>25</td>
 <td>4</td>
 <td>0</td>
 <td>20</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Burrows, then pops up next to you and bites.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
+<td>Brute</td>
+<td>Bite, Burrow</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Guardian</td>
+<td>Bite, Burrow</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Bite, Burrow, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Bite - light bite<ul>
 <li>Effects: damage(3-5)</li>
@@ -3423,6 +4409,7 @@
 <li>Effects: burrow</li>
 </ul>
 </li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3441,6 +4428,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3451,11 +4439,34 @@
 <td>0</td>
 <td>24</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Beast</td>
 </tr>
 </tbody>
 </table>
-<p>Venom Fang poisons for 2 turns. Coil raises Resistance and the next bite.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Venom Fang poisons for 2 turns.</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Brute</td>
+<td>Venom Fang, Coil</td>
+</tr>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Skirmisher</td>
+<td>Venom Fang, Scurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Venom Fang - poison 2 turns<ul>
 <li>Effects: bonus_if(coiled x1.5, caster) · damage(6-9) · status(<a href="../statuses/#poison">poison</a> 6x2)</li>
@@ -3465,6 +4476,7 @@
 <li>Effects: status(<a href="../statuses/#coiled">coiled</a>, self)</li>
 </ul>
 </li>
+<li>Scurry - step back after a hit</li>
 </ul>
 <p>Drops:</p>
 <ul>
@@ -3483,6 +4495,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3493,11 +4506,29 @@
 <td>0</td>
 <td>105</td>
 <td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Shell Crush hits hard. Reflect sends half of each hit back.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span></td>
+<td>Guardian</td>
+<td>Shell Crush, Reflect</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Shell Crush - heavy blow<ul>
 <li>Effects: damage(9-12)</li>
@@ -3527,6 +4558,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3537,11 +4569,29 @@
 <td>0</td>
 <td>0</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Plant</td>
 </tr>
 </tbody>
 </table>
 <p>Spits sap that drains 1 AP.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Caster</td>
+<td>Sap Spit</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Sap Spit - drains AP<ul>
 <li>Effects: damage(3-5) · status(<a href="../statuses/#rattled">rattled</a>, 60%)</li>
@@ -3559,6 +4609,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3569,11 +4620,29 @@
 <td>0</td>
 <td>315</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span>, <span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
+<td>Undead</td>
 </tr>
 </tbody>
 </table>
 <p>Guards the temple key. Binding Wraps costs you 1 MP next turn.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span>, <span class="hz-el" style="background:#a87850;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Earth</span>, <span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span>, <span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span>, <span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
+<td>Guardian</td>
+<td>Wrapping Swipe, Binding Wraps</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Wrapping Swipe - heavy swipe<ul>
 <li>Effects: damage(6-8)</li>
@@ -3601,6 +4670,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3611,11 +4681,29 @@
 <td>0</td>
 <td>88</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Acid Bite poisons for 3 turns. Coil raises its guard.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Skirmisher</td>
+<td>Acid Bite, Coil</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Acid Bite - poisons 80%<ul>
 <li>Effects: damage(7-10) · status(<a href="../statuses/#poison">poison</a> 7x3, 80%)</li>
@@ -3644,6 +4732,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3654,11 +4743,29 @@
 <td>0</td>
 <td>85</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Most cuts poison for 3 turns.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Skirmisher</td>
+<td>Venom Scythe, Scythe Flurry</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Venom Scythe - poisons 70%<ul>
 <li>Effects: damage(5-7) · status(<a href="../statuses/#poison">poison</a> 7x3, 70%)</li>
@@ -3686,6 +4793,7 @@
 <th>MATK</th>
 <th>XP</th>
 <th>Element</th>
+<th>Race</th>
 </tr>
 </thead>
 <tbody>
@@ -3696,11 +4804,29 @@
 <td>6</td>
 <td>82</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Insect</td>
 </tr>
 </tbody>
 </table>
 <p>Webs you from 2–4 tiles; 50% to root.</p>
-<p>Kit (first is the basic attack):</p>
+<p>Roles (the element a spawn rolls picks its role and kit; the first skill of a row is its basic attack):</p>
+<table>
+<thead>
+<tr>
+<th>Elements</th>
+<th>Role</th>
+<th>Skills</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
+<td>Caster</td>
+<td>Venom Web, Toxic Fang</td>
+</tr>
+</tbody>
+</table>
+<p>Skills:</p>
 <ul>
 <li>Venom Web - roots · range 2–4<ul>
 <li>Effects: damage(6-9) · status(<a href="../statuses/#rooted">rooted</a>, 50%)</li>
