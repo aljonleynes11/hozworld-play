@@ -359,6 +359,8 @@ Undead element icon (`assets/icons/elements/undead.png`, 64x64) - Generated with
 
 Menu and button icons (assets/icons/menu/*.png) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 
+- Player tap-menu icons (`assets/icons/menu/whisper.png`, `assets/icons/menu/friend_add.png`, `assets/icons/menu/friend_remove.png`, `assets/icons/menu/party_invite.png`, `assets/icons/menu/block.png`, `assets/icons/menu/unblock.png`, `assets/icons/menu/report.png`) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
+
 ## World markers (`assets/icons/markers/`)
 
 World markers (assets/icons/markers/*.png: talk, quest, fight, turn, boss, elite, in 4- and 6-frame loops) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
@@ -390,3 +392,7 @@ Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 ## Portable room cards (`assets/ui/rooms/`)
 
 Room card pictures (`assets/ui/rooms/room_forest.webp`, `room_garden.webp`, `room_mine.webp`, `room_pond.webp`: 320x205 renders of the game's own Forest, Garden, Mine and Pond rooms, 2026-12-12) - rendered in-project from the game's own map art; Owned by the project
+
+## Code libraries
+
+GameAnalytics SDK (`gameanalytics_sdk` Flutter plugin 1.3.1 and the self-hosted JavaScript SDK 4.4.6 for the web build) - GameAnalytics, https://www.gameanalytics.com, MIT

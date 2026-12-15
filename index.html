@@ -148,6 +148,9 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <!-- GameAnalytics JavaScript SDK 4.4.6, self-hosted (MIT; see gameanalytics.LICENSE.txt).
+       Self-hosted on purpose, and NOT loaded here: analytics.dart injects the script
+       only after the player said yes (consent gate). -->
   <!-- flutter_soloud (sound effects) needs its WASM module loaded before Flutter starts -->
   <script src="assets/packages/flutter_soloud/web/libflutter_soloud_plugin.js" defer></script>
   <script src="assets/packages/flutter_soloud/web/init_module.dart.js" defer></script>
@@ -164,6 +167,6 @@
       }, true);
     });
   </script>
-  <script src="flutter_bootstrap.js?v=ab6558d7c-1215-103244" async></script>
+  <script src="flutter_bootstrap.js?v=478cd53ff-1215-152409" async></script>
 </body>
 </html>
