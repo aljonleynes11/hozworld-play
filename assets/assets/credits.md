@@ -140,6 +140,9 @@
 | Village and frontier art (`assets/decor/elements/*`: signs, banners, lamps, palisade gate, rocks, stumps, bushes, mushrooms, crystals, ruin pillars and arches; sliced from the two sheets, native scale) | pmvuongvna · https://pmvuongvna.itch.io/rpg-environments-packs · Pixel-Art Fantasy Village Assets and Pixel RPG Environment and Elemental Asset Sheet (also downscaled copies as `assets/decor/trees/stump.png`, `assets/decor/rocks/rock_pile.png`, `assets/decor/rocks/boulder_a.png`, `assets/decor/rocks/boulder_b.png`) | licence not stated, permission pending |
 | Meadow fight backdrop (`backdrop/meadow/*`) | Grassy Meadow Parallax Background v1 | license: TODO confirm source |
 | Loading screen painting (`assets/ui/loading/loading_bg.jpg`) | Generated with Google Gemini (AI) · provided by the project owner | owner-supplied (AI-generated) |
+| Boot painting without the hero and birds (`assets/ui/boot/boot_bg.jpg`, 2026-12-16) | The loading painting, hero and birds taken out with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
+| Boot hero idle strip, 8 frames (`assets/ui/boot/boot_hero_strip.webp`, 2026-12-16) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
+| Boot sky birds, 7-frame flap strip (`assets/ui/boot/boot_bird_strip.webp`, 2026-12-16) | Generated with ChatGPT (AI) · provided by the project owner | owner-supplied (AI-generated) |
 | Map-change loading painting (`assets/ui/loading/loading_map_bg.jpg`) | Provided by the project owner (AI-generated) | owner-supplied (AI-generated) |
 | Village painting with its citizens (`assets/ui/loading_cdn/simula_village.jpg`, CDN only since 2026-12-07) | Provided by the project owner (AI-generated) | owner-supplied (AI-generated) |
 | Warchief's Hold loading painting (`assets/ui/loading_cdn/simula_orc_fortress.jpg`, CDN only since 2026-12-07) | Provided by the project owner (AI-generated) | owner-supplied (AI-generated) |
