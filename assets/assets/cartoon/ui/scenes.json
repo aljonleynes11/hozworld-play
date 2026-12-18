@@ -1,0 +1,84 @@
+{
+ "boot": {
+  "bg": "boot_bg.jpg",
+  "layers": [
+   {
+    "file": "boot_hero.webp",
+    "frames": 8,
+    "ms": 130,
+    "x": 0.00397,
+    "y": 0.20208,
+    "w": 0.55423,
+    "h": 0.34737
+   }
+  ]
+ },
+ "landing": {
+  "bg": "landing_bg.jpg",
+  "layers": [
+   {
+    "file": "landing_fire.webp",
+    "frames": 8,
+    "ms": 100,
+    "x": 0.39815,
+    "y": 0.36325,
+    "w": 0.30159,
+    "h": 0.13797
+   },
+   {
+    "file": "landing_gull0.webp",
+    "frames": 8,
+    "ms": 110,
+    "x": 0.66402,
+    "y": 0.08913,
+    "w": 0.13757,
+    "h": 0.05006,
+    "glideX": 0.05,
+    "glideMs": 14000
+   },
+   {
+    "file": "landing_gull1.webp",
+    "frames": 8,
+    "ms": 110,
+    "x": 0.75661,
+    "y": 0.11294,
+    "w": 0.13492,
+    "h": 0.04701,
+    "glideX": 0.05,
+    "glideMs": 16500
+   },
+   {
+    "file": "landing_hero.webp",
+    "frames": 8,
+    "ms": 130,
+    "x": 0.00529,
+    "y": 0.28022,
+    "w": 0.39021,
+    "h": 0.25153
+   }
+  ]
+ },
+ "meadow": {
+  "bg": "meadow_bg.jpg",
+  "layers": [
+   {
+    "file": "meadow_slime.webp",
+    "frames": 8,
+    "ms": 190,
+    "x": 0.43651,
+    "y": 0.20147,
+    "w": 0.43254,
+    "h": 0.12393
+   },
+   {
+    "file": "meadow_hero.webp",
+    "frames": 8,
+    "ms": 130,
+    "x": 0.0,
+    "y": 0.27839,
+    "w": 0.51058,
+    "h": 0.33455
+   }
+  ]
+ }
+}
