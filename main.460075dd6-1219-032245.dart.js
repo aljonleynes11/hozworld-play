@@ -54344,7 +54344,7 @@ $.aNS.i(0,q,p)
 if($.aNS.a>200)A.dsF(p)
 n=A.dmp(c)
 m=A.m(t.N,t.z)
-J.e8(m,"build","9d1220a57-1219-024309")
+J.e8(m,"build","460075dd6-1219-032245")
 J.e8(m,"platform",A.dsu())
 J.e8(m,"url",A.dPd())
 J.e8(m,"level",d)
@@ -54447,7 +54447,7 @@ return o}catch(k){return""}},
 dsu(){var s,r
 try{s=A.cn()
 return"web:"+s.b}catch(r){return"unknown"}},
-dmp(a){var s=t.N,r=A.v(["build","9d1220a57-1219-024309"],s,t.z)
+dmp(a){var s=t.N,r=A.v(["build","460075dd6-1219-032245"],s,t.z)
 r.i(0,"user_id",A.Mt(new A.bS9()))
 r.i(0,"char_id",A.Mt(new A.bSa()))
 r.i(0,"map",A.Mt(new A.bSb()))
@@ -55726,7 +55726,7 @@ var $async$chx=A.p(function(d,e){if(d===1)return A.q(e,r)
 for(;;)switch(s){case 0:m=A.m(t.N,t.z)
 m.i(0,"map",c)
 m.i(0,"char_id",b)
-m.i(0,"build","9d1220a57-1219-024309")
+m.i(0,"build","460075dd6-1219-032245")
 if(a!=null)m.i(0,"channel",a)
 s=3
 return A.e(A.jg("zone_ticket",m),$async$chx)
@@ -181992,7 +181992,7 @@ s=$.wf()
 return new A.Of(q,r,s.b,s.gd8(s),null)},
 $S:852}
 A.bCT.prototype={
-$2(a,b){var s,r,q,p,o,n="9d1220a57-1219-024309",m=$.bt().geu()
+$2(a,b){var s,r,q,p,o,n="460075dd6-1219-032245",m=$.bt().geu()
 if(!m.x1&&!m.xr)return B.u
 if(m.xr)return A.cEd(m.y1,m.y2,!1,new A.bCP(m),!0,!1)
 s=m.x2
@@ -182407,7 +182407,7 @@ if(!p.e)if(p.d==="yes")o=!(p.a.length!==0&&p.b.length!==0)
 if(o){s=1
 break}p.f=p.e=!0
 s=3
-return A.e(p.c.xQ(0,p.a,p.b,"9d1220a57-1219-024309"),$async$Du)
+return A.e(p.c.xQ(0,p.a,p.b,"460075dd6-1219-032245"),$async$Du)
 case 3:case 1:return A.r(q,r)}})
 return A.t($async$Du,r)},
 akA(a,b){var s,r,q=this
@@ -183806,7 +183806,7 @@ j===$&&A.b()
 n.ch=new A.hV(j,A.w(j).j("hV<1>")).pD(n.gaR0(),new A.bsP(n),new A.bsQ(n))
 j=A.m(t.N,t.z)
 j.i(0,"proto",6)
-j.i(0,"build","9d1220a57-1219-024309")
+j.i(0,"build","460075dd6-1219-032245")
 j.i(0,"pvp",1)
 if(a.length!==0)j.i(0,"char_id",a)
 n.yN(1,j)
@@ -236817,7 +236817,7 @@ p=A.v(["agi",2,"lvl",0.35],a4,a5)
 p=A.bp("shootDouble",2,6,0,i,"A snap shot that costs only 2 AP: cheap enough to fire twice a turn.",h,A.a([A.bn(2,3)],a7),c,"air",g,B.I,B.H,0.1,B.bgw,"2 AP shot",!0,d,!0,5,2,g,"Quick Shot","","vfx_arrow_wind",l,p,d,j,1,"agi",!1,e,m,0,0,"vfx_hit_wind")
 o=A.bp("shootMark",2,8,4,b,"Sharpens your aim for 2 turns: +2 range and +20% crit chance.",h,A.a([A.cJ(new A.aRm(),1,"",a0)],a7),c,a,g,B.I,B.H,0.1,B.bb4,"+2 range \xb7 +20% crit \xb7 2 turns \xb7 cd 4",!1,"hawkEye",!1,0,0,g,"Hawk Eye","","",a1,B.w,"hawkEye",g,1,g,!1,b,m,0,0,"vfx_hawk_eye")
 a5=A.v(["lvl",1.6],a4,a5)
-return A.v(["pushArrow",a6,"poisonArrow",q,"quickShot",p,"hawkEye",o,"pinningShot",A.bp("shootKneel",3,6,0,i,"Pins the target for 1 turn: it cannot move on its next turn.",h,A.a([A.bn(3,4),A.cJ(new A.aRn(),1,"","target")],a7),k,a,g,B.I,B.H,0.1,B.aHJ,"pinned 1 turn",!0,a2,!0,5,2,g,"Pinning Shot","","vfx_arrow_blue",a1,a5,a2,j,1,g,!1,e,m,0,0,"vfx_pin_stakes"),"keenEye",A.bp("scoutLook",2,8,4,b,"Your eye settles for 2 turns: your hits deal 20% more damage.",h,A.a([A.cJ(new A.aRo(),1,"",a0)],a7),c,a,g,B.I,B.H,0.1,B.aUy,"+20% damage \xb7 2 turns \xb7 cd 4",!1,"keenEye",!1,0,0,g,"Keen Eye","","",a1,B.w,"keenEye",g,1,g,!1,b,m,0,0,"combo_keenEye"),"windrunner",A.bp("windDash",2,8,4,b,"A gust at your back: +1 MP at the start of your next turn.",h,A.a([A.cJ(new A.aRp(),1,"",a0)],a7),k,a,g,B.I,B.H,0.1,B.aCc,"+1 MP next turn \xb7 cd 4",!1,a3,!1,0,0,g,"Windrunner","","",a1,B.w,a3,g,1,g,!1,b,m,0,0,"")],a4,t.gv)})
+return A.v(["pushArrow",a6,"poisonArrow",q,"quickShot",p,"hawkEye",o,"pinningShot",A.bp("shootKneel",3,6,2,i,"Pins the target for 1 turn: it cannot move on its next turn.",h,A.a([A.bn(3,4),A.cJ(new A.aRn(),1,"","target")],a7),k,a,g,B.I,B.H,0.1,B.aHJ,"pinned 1 turn \xb7 cd 2",!0,a2,!0,5,2,g,"Pinning Shot","","vfx_arrow_blue",a1,a5,a2,j,1,g,!1,e,m,0,0,"vfx_pin_stakes"),"keenEye",A.bp("scoutLook",2,8,4,b,"Your eye settles for 2 turns: your hits deal 20% more damage.",h,A.a([A.cJ(new A.aRo(),1,"",a0)],a7),c,a,g,B.I,B.H,0.1,B.aUy,"+20% damage \xb7 2 turns \xb7 cd 4",!1,"keenEye",!1,0,0,g,"Keen Eye","","",a1,B.w,"keenEye",g,1,g,!1,b,m,0,0,"combo_keenEye"),"windrunner",A.bp("windDash",2,8,4,b,"A gust at your back: +1 MP at the start of your next turn.",h,A.a([A.cJ(new A.aRp(),1,"",a0)],a7),k,a,g,B.I,B.H,0.1,B.aCc,"+1 MP next turn \xb7 cd 4",!1,a3,!1,0,0,g,"Windrunner","","",a1,B.w,a3,g,1,g,!1,b,m,0,0,"")],a4,t.gv)})
 s($,"dUq","cY6",()=>{var q,p,o,n,m,l="shrapnel",k="archer",j="tile",i="arrowHit",h="vfx_arrow_stone",g="projectile",f="phys",e=null,d="poison",c="square",b="snapback",a="mobility",a0="smokeStep",a1="backstepShot",a2=t.N,a3=t.i,a4=A.v(["str",0.975,"lvl",1.13],a2,a3),a5=t.ZM
 a4=A.bp("shootStomp",4,6,0,g,"Aim in a straight line. A stone-packed arrow bursts in a fan that ends on the row you aimed at: 1 tile wide at range 1, 3 at range 2, 5 at range 3. Extra range (Hawk Eye) reaches farther but the fan never grows past 5 wide. Every foe caught is pushed 1 tile back, +6 if it collides.",f,A.a([A.PL(A.a([A.bn(2,3),A.ta(1,6,!1,!1,!1)],a5),3,"cone","any")],a5),"impact","earth",e,B.I,B.H,0.1,B.bcO,"straight-line fan \xb7 push 1 \xb7 +6 on collision",!0,l,!0,3,1,e,"Shrapnel","",h,"aoe",a4,l,i,1,"str",!0,j,k,0,0,"vfx_hit_stone")
 q=A.v(["luk",0.66,"lvl",0.82,"dot_luk",0.4,"dot_lvl",0.32],a2,a3)
@@ -238834,4 +238834,4 @@ return}var s=document.scripts
 function onLoad(b){for(var q=0;q<s.length;++q){s[q].removeEventListener("load",onLoad,false)}a(b.target)}for(var r=0;r<s.length;++r){s[r].addEventListener("load",onLoad,false)}})(function(a){v.currentScript=a
 var s=A.c7j
 if(typeof dartMainRunner==="function"){dartMainRunner(s,[])}else{s([])}})})()
-//# sourceMappingURL=main.9d1220a57-1219-024309.dart.js.map
+//# sourceMappingURL=main.460075dd6-1219-032245.dart.js.map
