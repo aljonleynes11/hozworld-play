@@ -1058,7 +1058,7 @@
 <td>1–3</td>
 <td>-</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
-<td>damage(6-8) · shield_bonus(6%)</td>
+<td>damage(6-8) · shield_bonus(1%)</td>
 </tr>
 <tr>
 <td>2</td>
@@ -1068,7 +1068,7 @@
 <td>0–3</td>
 <td>-</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
-<td>when(allies: heal_magic(13%)) · when(foes: damage(16-18))</td>
+<td>when(allies: heal_magic(5%)) · when(foes: damage(16-18))</td>
 </tr>
 <tr>
 <td>3</td>
@@ -1076,7 +1076,7 @@
 <td><img alt="" src="../../img/skill_sword.png" width="32" /> Divine Pull</td>
 <td>2</td>
 <td>2–3</td>
-<td>1</td>
+<td>-</td>
 <td><span class="hz-el" style="background:#43c6b5;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Air</span></td>
 <td>damage(5-7) · push(2, collide 10, pull)</td>
 </tr>
@@ -1138,7 +1138,7 @@
 <td>1–3</td>
 <td>2</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
-<td>when(dist 2+: gap_close(2)) · damage(5-7) · shield_bonus(10%) · range cannot be modified</td>
+<td>when(dist 2+: gap_close(2)) · damage(5-7) · shield_bonus(2%) · range cannot be modified</td>
 </tr>
 <tr>
 <td>10</td>
@@ -1166,9 +1166,9 @@
 <td><img alt="" src="../../img/skill_sword.png" width="32" /> Holy Shield</td>
 <td>3</td>
 <td>0–3</td>
-<td>-</td>
+<td>3</td>
 <td><span class="hz-el" style="background:#9aa3ad;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Neutral</span></td>
-<td>shield(18%)</td>
+<td>shield(14%)</td>
 </tr>
 <tr>
 <td>13</td>
@@ -1178,7 +1178,7 @@
 <td>0–3</td>
 <td>5</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
-<td>around(2) · shield_bonus(12%) · around(2)</td>
+<td>around(2) · shield_bonus(3%) · around(2)</td>
 </tr>
 <tr>
 <td>14</td>
@@ -1188,7 +1188,7 @@
 <td>0–3</td>
 <td>5</td>
 <td><span class="hz-el" style="background:#4da3ff;color:#fff;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Water</span></td>
-<td>heal_magic(14%) · around(3) · around(3)</td>
+<td>heal_magic(8%) · around(3) · around(3)</td>
 </tr>
 <tr>
 <td>15</td>
@@ -1215,14 +1215,14 @@
 <h2 id="judgment"><img alt="" src="../../img/skill_sword.png" width="32" /> Judgment</h2>
 <p>A searing bolt with the force of your arm behind it. It also shields you a little.</p>
 <ul>
-<li>Effects: damage(6-8) · shield_bonus(6%)</li>
-<li>Scales with: int x0.7, lvl x0.91</li>
+<li>Effects: damage(6-8) · shield_bonus(1%)</li>
+<li>Scales with: int x0.85, lvl x0.35</li>
 </ul>
 <h2 id="mending-tide"><img alt="" src="../../img/skill_sword.png" width="32" /> Mending Tide</h2>
 <p>A cool tide that mends an ally, or crashes on a foe.</p>
 <ul>
-<li>Effects: when(allies: heal_magic(13%)) · when(foes: damage(16-18))</li>
-<li>Scales with: luk x0.35, lvl x0.63</li>
+<li>Effects: when(allies: heal_magic(5%)) · when(foes: damage(16-18))</li>
+<li>Scales with: luk x1.0, lvl x0.25</li>
 </ul>
 <h2 id="divine-pull"><img alt="" src="../../img/skill_sword.png" width="32" /> Divine Pull</h2>
 <p>A gust hauls a unit 2 tiles toward you (allies too; +10 on collision) and buffets it for a little damage.</p>
@@ -1263,8 +1263,8 @@
 <h2 id="shield-charge"><img alt="" src="../../img/skill_charge.png" width="32" /> Shield Charge</h2>
 <p>Charge up to 2 tiles into a foe: the blow lands, and a searing ward shields you.</p>
 <ul>
-<li>Effects: when(dist 2+: gap_close(2)) · damage(5-7) · shield_bonus(10%) · range cannot be modified</li>
-<li>Scales with: int x0.165, lvl x0.432</li>
+<li>Effects: when(dist 2+: gap_close(2)) · damage(5-7) · shield_bonus(2%) · range cannot be modified</li>
+<li>Scales with: int x0.35, lvl x0.15</li>
 </ul>
 <h2 id="grace-step"><img alt="" src="../../img/skill_boot.png" width="32" /> Grace Step</h2>
 <p>A ripple carries you to any empty tile within 3, healing yourself and every ally next to the tile you land on.</p>
@@ -1281,21 +1281,21 @@
 <h2 id="holy-shield"><img alt="" src="../../img/skill_sword.png" width="32" /> Holy Shield</h2>
 <p>Absorbs damage for 2 turns or until used up. Usable on any ally or you.</p>
 <ul>
-<li>Effects: shield(18%)</li>
+<li>Effects: shield(14%)</li>
 <li>Scales with: lvl x0.5</li>
 </ul>
 <h2 id="aegis"><img alt="" src="../../img/skill_book.png" width="32" /> Aegis</h2>
 <p>Raises the aegis: you and every ally within 2 gain a shield, and every foe within 2 takes fire damage.</p>
 <ul>
-<li>Effects: around(2) · shield_bonus(12%) · around(2)</li>
-<li>Scales with: int x1.4, lvl x1.47</li>
+<li>Effects: around(2) · shield_bonus(3%) · around(2)</li>
+<li>Scales with: int x1.7, lvl x0.4</li>
 </ul>
 <p><img alt="Aegis effect" src="../../img/fx_vfx_holy_sigil.gif" /></p>
 <h2 id="miracle"><img alt="" src="../../img/skill_heart.png" width="32" /> Miracle</h2>
 <p>A miracle: you and every ally within 3 are healed, and every foe within 3 takes water damage.</p>
 <ul>
-<li>Effects: heal_magic(14%) · around(3) · around(3)</li>
-<li>Scales with: luk x0.725, lvl x0.93</li>
+<li>Effects: heal_magic(8%) · around(3) · around(3)</li>
+<li>Scales with: luk x1.8, lvl x0.3</li>
 </ul>
 <p><img alt="Miracle effect" src="../../img/fx_vfx_holy_wave.gif" /></p>
 <h2 id="rapture"><img alt="" src="../../img/skill_staff.png" width="32" /> Rapture</h2>
