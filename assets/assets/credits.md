@@ -244,6 +244,7 @@ Hero layers (body, heads, hair, clothes in `assets/lpc/`): Universal LPC Sprites
 | Icons | Author | License |
 |---|---|---|
 | Weapon / spell / item icons (`bow`, `staff`, `dagger`, `sword`, `ice`, `bolt`, `poison`, `shadow`, `charge`, `bash`, `eye`, `mirror`, `scroll`, `book`, `leaf`, `clock`, `agate`, `bone`) | Henrique Lazarini (7Soul1), "496 pixel art icons for medieval/fantasy RPG" (repack by OpenGameArt user gnola14 of his 420-icon set and two expansions) | CC0 (public domain) · https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg |
+| Decline button icon (`decline`: a door with a leaving arrow) | Generated with ChatGPT (AI), provided by the project owner | Owned by the project |
 | Generic UI symbols (`heart`, `close`, `menu`, `dice`, `rotate_l`, `rotate_r`, `arrow`, `skull`, `trophy`, `boot`) | Drawn for this project (HozWorld) | CC0 (public domain) |
 | Monster and material loot icons (`assets/icons/loot/*`: slime, beetle, bone, insect, plant and orc drops) | CraftPix.net, "Free RPG Loot Icons Pixel Art" · https://craftpix.net/freebies/ | CraftPix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |
 | Monster and material loot icons (`assets/icons/loot/*`: undead drops) | CraftPix.net, "Free Undead Loot Pixel Art Icons" · https://craftpix.net/freebies/ | CraftPix free licence (commercial games OK, no redistribution of the pack) · https://craftpix.net/file-licenses/ |

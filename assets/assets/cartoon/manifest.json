@@ -1,5 +1,50 @@
 {
 "landing": {
+"ground_landing_0": {
+"file": "ground_landing80_0.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_1": {
+"file": "ground_landing80_1.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_2": {
+"file": "ground_landing80_2.webp",
+"w": 960,
+"h": 1024
+},
+"ground_landing_3": {
+"file": "ground_landing80_3.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_4": {
+"file": "ground_landing80_4.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_5": {
+"file": "ground_landing80_5.webp",
+"w": 960,
+"h": 1024
+},
+"ground_landing_6": {
+"file": "ground_landing80_6.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_7": {
+"file": "ground_landing80_7.webp",
+"w": 1024,
+"h": 1024
+},
+"ground_landing_8": {
+"file": "ground_landing80_8.webp",
+"w": 960,
+"h": 1024
+},
 "bonfire": {
 "file": "bonfire.webp",
 "w": 256,
@@ -284,26 +329,6 @@
 "file": "exit_ring_anim_5.webp",
 "w": 64,
 "h": 64
-},
-"ground_landing_0": {
-"file": "ground_landing_0.webp",
-"w": 1024,
-"h": 1024
-},
-"ground_landing_1": {
-"file": "ground_landing_1.webp",
-"w": 832,
-"h": 1024
-},
-"ground_landing_2": {
-"file": "ground_landing_2.webp",
-"w": 1024,
-"h": 576
-},
-"ground_landing_3": {
-"file": "ground_landing_3.webp",
-"w": 832,
-"h": 576
 },
 "exit_ring_anim_0": {
 "file": "exit_ring_anim_0.webp",
