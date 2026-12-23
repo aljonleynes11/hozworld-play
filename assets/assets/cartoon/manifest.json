@@ -2282,6 +2282,13 @@
 "h": 896
 }
 },
+"exp": {
+"px:king_slime_px.png": {
+"file": "king_slime_px.webp",
+"w": 384,
+"h": 1024
+}
+},
 "shared": {
 "bonfire": {
 "file": "bonfire.webp",
@@ -5143,6 +5150,12 @@
 "w": 624,
 "h": 1664
 },
+"px:mimic_px.png": {
+"file": "mob_mimic_px.webp",
+"w": 384,
+"h": 1024,
+"plain": true
+},
 "px:orc_grunt_px.png": {
 "file": "mob_orc_grunt_px.webp",
 "w": 576,
@@ -7514,6 +7527,11 @@
 "file": "mob_orc_captain_px__water.webp",
 "w": 624,
 "h": 1664
+},
+"mimic_px.png|neutral": {
+"file": "mob_mimic_px.webp",
+"w": 384,
+"h": 1024
 },
 "orc_grunt_px.png|neutral": {
 "file": "mob_orc_grunt_px.webp",

@@ -250,5 +250,20 @@
  },
  "sunscar_sunken_vault.jpg": {
   "bg": "sunscar_sunken_vault_bg.jpg"
+ },
+ "expedition_floor_1_entrance.jpg": {
+  "bg": "expedition_floor_1_entrance.jpg"
+ },
+ "expedition_floor_2_corridor.jpg": {
+  "bg": "expedition_floor_2_corridor.jpg"
+ },
+ "expedition_floor_3_cavern.jpg": {
+  "bg": "expedition_floor_3_cavern.jpg"
+ },
+ "expedition_floor_4_traproom.jpg": {
+  "bg": "expedition_floor_4_traproom.jpg"
+ },
+ "expedition_floor_5_crystals.jpg": {
+  "bg": "expedition_floor_5_crystals.jpg"
  }
 }
