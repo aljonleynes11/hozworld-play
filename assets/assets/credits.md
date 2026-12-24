@@ -385,6 +385,8 @@ Keep this file, and the credit line in the game, with any copy you ship.
 
 Status icons (assets/icons/status/*.png) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 
+Sunscar status badges (`assets/icons/status/{carried,carrying,lifeline,loaded_coin,coal_coat}.png` and `assets/cartoon/icons/status__{carried,carrying,lifeline,loaded_coin,coal_coat}.webp`, 2026-12-24; prompt in `docs/art_prompts/icons/status.md`) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
+
 Faith badge (`assets/icons/status/faith.png`; 2026-12-13, made from the project's own Paladin trait emblem `assets/icons/traits/priest_paladin.png`) - Made by HozWorld from the project's own art; Owned by the project
 
 ## Stat icons (`assets/icons/stats/`)
@@ -401,6 +403,14 @@ Skill-type badges (assets/icons/skill_types/*.png) - Generated with ChatGPT (AI)
 Skill icons (assets/icons/skills/*.png) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 
 Punch icon (`assets/icons/skills/punch.png`, the Adventurer's basic attack; source `docs/design/icons/punch.png`) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
+
+Sunscar trait line icons (`assets/icons/skills/{sun_flare,heatstroke,high_noon}.png`, `assets/icons/traits/sunscar_sunspeaker.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet.png`, prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
+
+Sunscar class line icons (`assets/icons/skills/{thirst,gust_palm,palm_shade,salt_circle,geyser,solar_wind,warm_light,sand_lance,sand_copy,sand_tomb,dune_wave,haul,hurl,waterskin,leg_sweep,great_heave}.png`, `assets/icons/traits/sunscar_caravaneer.png`, `sunscar_sandweaver.png`, `sunscar_oasis_keeper.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_{priest,mage,swordsman}.png`, prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
+
+Sunscar Archer line icon (`assets/icons/skills/barbed_shot.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_archer.png`, prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
+
+Sunscar v3 line icons (`assets/icons/skills/{plant_sword,recall_blade,leaden_glyph,shelter_glyph,steel_thread,sword_chorus,roundabout,raise_beacon,shift_beacon,beacon_leap,guiding_shot,burn_out,signal_barrage,thornspray,shaft_fence,reel_in,sky_quills,quillburst,sand_switch,beckon_copy,stoke,warm_up,coal_coat,cinder_feast,hearth,heartfire,powder_keg,light_the_fuse,dust_keg,tar_keg,punt,king_keg,coin_toss,double_down,lucky_sip,coin_shower,loaded_coin,both_sides,water_jug,pour,pass_the_jug,tip_over,lifeline,retie,taut_line,share_the_load,snap_the_line}.png`, `assets/icons/traits/` `sunscar_blade_warden.png`, `sunscar_beacon_keeper.png`, `sunscar_quillback.png`, `sunscar_ember_heart.png`, `sunscar_sapper.png`, `sunscar_coin_flipper.png`, `sunscar_light_weaver.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_v3_{swordsman,archer,mage,thief,priest,emblems}.png` (`sky_quills` from `docs/design/icons/sunscar_trait_sky_quills.png`), prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
 
 ## Trait line emblems (`assets/icons/traits/`)
 
@@ -462,3 +472,17 @@ Room card pictures (`assets/ui/rooms/room_forest.webp`, `room_garden.webp`, `roo
 ## Code libraries
 
 GameAnalytics SDK (`gameanalytics_sdk` Flutter plugin 1.3.1 and the self-hosted JavaScript SDK 4.4.6 for the web build) - GameAnalytics, https://www.gameanalytics.com, MIT
+
+## Sunscar placed objects (`assets/sprites/objects/`)
+
+`spectral_sword.png`, `keg.png`, `keg_dust.png`, `keg_tar.png`, `keg_king.png`, `water_jug.png`, `stuck_arrow.png` (2026-12-24) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project. Prompts: `docs/art_prompts/objects/sunscar_objects.md`
+
+`beacon.png` (the stone beacon tower, 2026-12-25) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
+
+## Sunscar trait-line effects (`assets/vfx/`)
+
+`assets/vfx/warrior/vfx_sword_glyph.png`, `assets/vfx/warrior/vfx_sword_chorus.png`, `assets/vfx/warrior/vfx_great_heave.png`, `assets/vfx/fire/vfx_beacon_light.png`, `assets/vfx/fire/vfx_burn_out.png`, `assets/vfx/arrow/vfx_signal_barrage.png`, `assets/vfx/arrow/vfx_quillburst.png`, `assets/vfx/misc/vfx_sand_rise.png`, `assets/vfx/misc/vfx_dune_wave.png`, `assets/vfx/fire/vfx_hearth_ring.png`, `assets/vfx/fire/vfx_heartfire.png`, `assets/vfx/fire/vfx_keg_blast.png`, `assets/vfx/fire/vfx_king_blast.png`, `assets/vfx/misc/vfx_coin_heads.png`, `assets/vfx/misc/vfx_coin_tails.png`, `assets/vfx/misc/vfx_both_sides.png`, `assets/vfx/water/vfx_jug_pour.png`, `assets/vfx/water/vfx_geyser.png`, `assets/vfx/light/vfx_light_rope.png`, `assets/vfx/light/vfx_line_snap.png` (2026-12-24) - Generated with ChatGPT (AI), provided by the project owner; cut, looped and recoloured by our own script; Owned by the project. Prompts: `docs/art_prompts/vfx/sunscar_v3.md` and `sunscar_tier5.md`
+
+## Hero carry and object moves (`assets/sprites/heroes/`, the car sheets)
+
+`h3d_cdn/m_cas_car.png`, `h3d_cdn/f_cas_car.png`, the `_hi_car1`, `_hi_car2`, `_hi_car3` atlases of both casual bodies, their part maps and six hairs, and the car shadows in `h3d_hi/` (2026-12-25): the casual hero above posed with KayKit "Character Animations" (Kay Lousberg, https://kaylousberg.itch.io/kaykit-character-animations, CC0) and Quaternius "Universal Animation Library 2" (https://quaternius.com/packs/universalanimationlibrary2.html, CC0); rendered to 2D by HozWorld.
