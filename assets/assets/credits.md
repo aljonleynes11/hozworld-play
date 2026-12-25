@@ -410,7 +410,7 @@ Sunscar class line icons (`assets/icons/skills/{thirst,gust_palm,palm_shade,salt
 
 Sunscar Archer line icon (`assets/icons/skills/barbed_shot.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_archer.png`, prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
 
-Sunscar v3 line icons (`assets/icons/skills/{plant_sword,recall_blade,leaden_glyph,shelter_glyph,steel_thread,sword_chorus,roundabout,raise_beacon,shift_beacon,beacon_leap,guiding_shot,burn_out,signal_barrage,thornspray,shaft_fence,reel_in,sky_quills,quillburst,sand_switch,beckon_copy,stoke,warm_up,coal_coat,cinder_feast,hearth,heartfire,powder_keg,light_the_fuse,dust_keg,tar_keg,punt,king_keg,coin_toss,double_down,lucky_sip,coin_shower,loaded_coin,both_sides,water_jug,pour,pass_the_jug,tip_over,lifeline,retie,taut_line,share_the_load,snap_the_line}.png`, `assets/icons/traits/` `sunscar_blade_warden.png`, `sunscar_beacon_keeper.png`, `sunscar_quillback.png`, `sunscar_ember_heart.png`, `sunscar_sapper.png`, `sunscar_coin_flipper.png`, `sunscar_light_weaver.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_v3_{swordsman,archer,mage,thief,priest,emblems}.png` (`sky_quills` from `docs/design/icons/sunscar_trait_sky_quills.png`), prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
+Sunscar v3 line icons (`assets/icons/skills/{plant_sword,recall_blade,leaden_glyph,shelter_glyph,steel_thread,sword_chorus,roundabout,raise_beacon,shift_beacon,beacon_leap,guiding_shot,burn_out,signal_barrage,thornspray,shaft_fence,reel_in,sky_quills,quillburst,sand_switch,beckon_copy,stoke,warm_up,coal_coat,cinder_feast,hearth,heartfire,light_the_fuse,punt,coin_toss,double_down,lucky_sip,coin_shower,loaded_coin,both_sides,water_jug,pour,pass_the_jug,tip_over,lifeline,retie,taut_line,share_the_load,snap_the_line}.png`, `assets/icons/traits/` `sunscar_blade_warden.png`, `sunscar_beacon_keeper.png`, `sunscar_quillback.png`, `sunscar_ember_heart.png`, `sunscar_coin_flipper.png`, `sunscar_light_weaver.png`; 2026-12-24, cut from `docs/design/icons/sunscar_trait_sheet_v3_{swordsman,archer,mage,thief,priest,emblems}.png` (`sky_quills` from `docs/design/icons/sunscar_trait_sky_quills.png`), prompts in `docs/art_prompts/icons/sunscar_traits.md`) - Generated with ChatGPT (AI) for the project; Owned by the project
 
 ## Trait line emblems (`assets/icons/traits/`)
 
@@ -473,9 +473,13 @@ Room card pictures (`assets/ui/rooms/room_forest.webp`, `room_garden.webp`, `roo
 
 GameAnalytics SDK (`gameanalytics_sdk` Flutter plugin 1.3.1 and the self-hosted JavaScript SDK 4.4.6 for the web build) - GameAnalytics, https://www.gameanalytics.com, MIT
 
+## Sapper bombs
+
+`assets/icons/skills/{powder_keg,tar_keg,dust_keg,king_keg}.png`, `assets/icons/traits/sunscar_sapper.png`, `assets/sprites/objects/{keg,keg_tar,keg_dust,keg_king}.png` (2026-12-25) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project. Prompts: `docs/art_prompts/sapper_bombs.md` (look A)
+
 ## Sunscar placed objects (`assets/sprites/objects/`)
 
-`spectral_sword.png`, `keg.png`, `keg_dust.png`, `keg_tar.png`, `keg_king.png`, `water_jug.png`, `stuck_arrow.png` (2026-12-24) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project. Prompts: `docs/art_prompts/objects/sunscar_objects.md`
+`spectral_sword.png`, `water_jug.png`, `stuck_arrow.png` (2026-12-24) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project. Prompts: `docs/art_prompts/objects/sunscar_objects.md`
 
 `beacon.png` (the stone beacon tower, 2026-12-25) - Generated with ChatGPT (AI), provided by the project owner; Owned by the project
 
