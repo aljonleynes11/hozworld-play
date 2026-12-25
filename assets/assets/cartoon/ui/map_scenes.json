@@ -1,82 +1,82 @@
 {
  "simula_ashlands.jpg": {
   "bg": "simula_ashlands_bg.jpg",
-  "heroFile": "simula_ashlands_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00397,
-   0.34896,
-   0.75794,
-   0.45982
+   0.0258,
+   0.5584,
+   0.38839,
+   0.31038
   ]
  },
  "simula_cave.jpg": {
   "bg": "simula_cave_bg.jpg",
-  "heroFile": "simula_cave_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   0,
-   0.39211,
-   0.85979,
-   0.39658
+   0.05251,
+   0.581,
+   0.33498,
+   0.26769
   ]
  },
  "simula_chitin.jpg": {
   "bg": "simula_chitin_bg.jpg",
-  "heroFile": "simula_chitin_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00529,
-   0.34375,
-   0.7791,
-   0.46577
+   0.02329,
+   0.55513,
+   0.39342,
+   0.31439
   ]
  },
  "simula_frontier.jpg": {
   "bg": "simula_frontier_bg.jpg",
-  "heroFile": "simula_frontier_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.05291,
-   0.29464,
-   0.74074,
-   0.51637
+   0.00192,
+   0.52246,
+   0.43616,
+   0.34855
   ]
  },
  "simula_orc_fortress.jpg": {
   "bg": "simula_orc_fortress_bg.jpg",
-  "heroFile": "simula_orc_fortress_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.04365,
-   0.3378,
-   0.84392,
-   0.47173
+   0.02077,
+   0.55111,
+   0.39845,
+   0.31842
   ]
  },
  "simula_orc_warcamp.jpg": {
   "bg": "simula_orc_warcamp_bg.jpg",
-  "heroFile": "simula_orc_warcamp_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   0,
-   0.42783,
-   0.67725,
-   0.37574
+   0.06131,
+   0.60995,
+   0.31737,
+   0.25362
   ]
  },
  "simula_orc_whelps.jpg": {
   "bg": "simula_orc_whelps_bg.jpg",
-  "heroFile": "simula_orc_whelps_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.07275,
-   0.44196,
-   0.73148,
-   0.36235
+   0.06697,
+   0.61972,
+   0.30606,
+   0.24459
   ]
  },
  "simula_riverlands.jpg": {
   "bg": "simula_riverlands_bg.jpg",
-  "heroFile": "simula_riverlands_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00529,
-   0.29464,
-   0.89815,
-   0.51637
+   0.00192,
+   0.52246,
+   0.43616,
+   0.34855
   ],
   "layers": [
    {
@@ -92,12 +92,12 @@
  },
  "simula_shore.jpg": {
   "bg": "simula_shore_bg.jpg",
-  "heroFile": "simula_shore_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00661,
-   0.29464,
-   0.73677,
-   0.51637
+   0.00192,
+   0.52246,
+   0.43616,
+   0.34855
   ],
   "layers": [
    {
@@ -133,17 +133,17 @@
  },
  "simula_village.jpg": {
   "bg": "simula_village_bg.jpg",
-  "heroFile": "simula_village_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.02381,
-   0.30804,
-   0.70503,
-   0.50298
+   0.00758,
+   0.53151,
+   0.42485,
+   0.33951
   ]
  },
  "sunscar_ashfall.jpg": {
   "bg": "sunscar_ashfall_bg.jpg",
-  "heroFile": "sunscar_ashfall_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "layers": [
    {
     "file": "sunscar_embers.webp",
@@ -156,20 +156,20 @@
    }
   ],
   "hero": [
-   -0.00529,
-   0.31399,
-   0.94974,
-   0.49628
+   0.01041,
+   0.53528,
+   0.41919,
+   0.33499
   ]
  },
  "sunscar_coast.jpg": {
   "bg": "sunscar_coast_bg.jpg",
-  "heroFile": "sunscar_coast_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   0,
-   0.27455,
-   0.94841,
-   0.5067
+   0.00601,
+   0.49923,
+   0.42799,
+   0.34202
   ],
   "layers": [
    {
@@ -188,7 +188,7 @@
  },
  "sunscar_ember_dunes.jpg": {
   "bg": "sunscar_ember_dunes_bg.jpg",
-  "heroFile": "sunscar_ember_dunes_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "layers": [
    {
     "file": "sunscar_embers.webp",
@@ -201,35 +201,35 @@
    }
   ],
   "hero": [
-   -0.00529,
-   0.33259,
-   0.83598,
-   0.47768
+   0.01826,
+   0.54784,
+   0.40348,
+   0.32243
   ]
  },
  "sunscar_hollow.jpg": {
   "bg": "sunscar_hollow_bg.jpg",
-  "heroFile": "sunscar_hollow_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00529,
-   0.3378,
-   0.70899,
-   0.47173
+   0.02077,
+   0.55111,
+   0.39845,
+   0.31842
   ]
  },
  "sunscar_saltpan.jpg": {
   "bg": "sunscar_saltpan_bg.jpg",
-  "heroFile": "sunscar_saltpan_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "hero": [
-   -0.00661,
-   0.30804,
-   0.81746,
-   0.50298
+   0.00758,
+   0.53151,
+   0.42485,
+   0.33951
   ]
  },
  "sunscar_scorched.jpg": {
   "bg": "sunscar_scorched_bg.jpg",
-  "heroFile": "sunscar_scorched_hero.webp",
+  "heroFile": "meadow_hero.webp",
   "layers": [
    {
     "file": "sunscar_embers.webp",
@@ -242,10 +242,10 @@
    }
   ],
   "hero": [
-   -0.00529,
-   0.31399,
-   0.93254,
-   0.49628
+   0.01041,
+   0.53528,
+   0.41919,
+   0.33499
   ]
  },
  "sunscar_sunken_vault.jpg": {
