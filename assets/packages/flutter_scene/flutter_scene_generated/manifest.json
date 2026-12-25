@@ -12,8 +12,8 @@
     {
       "family": "material",
       "id": "physical",
-      "file": "opengl_es_vulkan/material.physical.8c11e63c.index.json",
-      "stamp": "a05197db30ae17e4",
+      "file": "opengl_es_vulkan/material.physical.76ef09c0.index.json",
+      "stamp": "5c8a01a709577a71",
       "target": "openglEs,vulkan"
     },
     {
@@ -26,8 +26,8 @@
     {
       "family": "material",
       "id": "physical#shaderbundle",
-      "file": "opengl_es_vulkan/material.physical.8c11e63c.shaderbundle",
-      "stamp": "a05197db30ae17e4",
+      "file": "opengl_es_vulkan/material.physical.76ef09c0.shaderbundle",
+      "stamp": "5c8a01a709577a71",
       "target": "openglEs,vulkan"
     },
     {
@@ -40,8 +40,8 @@
     {
       "family": "material",
       "id": "physical#sidecar",
-      "file": "opengl_es_vulkan/material.physical.8c11e63c.fmat.json",
-      "stamp": "a05197db30ae17e4",
+      "file": "opengl_es_vulkan/material.physical.76ef09c0.fmat.json",
+      "stamp": "5c8a01a709577a71",
       "target": "openglEs,vulkan"
     },
     {
@@ -54,8 +54,8 @@
     {
       "family": "shaderBundle",
       "id": "base",
-      "file": "opengl_es_vulkan/shaderbundle.base.bc756811.shaderbundle",
-      "stamp": "e05f75da86e08472",
+      "file": "opengl_es_vulkan/shaderbundle.base.76dd6c60.shaderbundle",
+      "stamp": "010e02efe2abb09d",
       "target": "openglEs,vulkan"
     }
   ]

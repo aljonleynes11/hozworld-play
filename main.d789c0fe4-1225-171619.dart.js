@@ -58108,7 +58108,7 @@ $.aUy.i(0,q,p)
 if($.aUy.a>200)A.dNm(p)
 n=A.dG1(c)
 m=A.m(t.N,t.z)
-J.en(m,"build","917483571-1225-132116")
+J.en(m,"build","d789c0fe4-1225-171619")
 J.en(m,"platform",A.dN1())
 J.en(m,"url",A.ec2())
 J.en(m,"level",d)
@@ -58211,7 +58211,7 @@ return o}catch(k){return""}},
 dN1(){var s,r
 try{s=A.cx()
 return"web:"+s.b}catch(r){return"unknown"}},
-dG1(a){var s=t.N,r=A.x(["build","917483571-1225-132116"],s,t.z)
+dG1(a){var s=t.N,r=A.x(["build","d789c0fe4-1225-171619"],s,t.z)
 r.i(0,"user_id",A.OU(new A.c2H()))
 r.i(0,"char_id",A.OU(new A.c2I()))
 r.i(0,"map",A.OU(new A.c2J()))
@@ -60411,7 +60411,7 @@ var $async$cvr=A.o(function(d,e){if(d===1)return A.q(e,r)
 for(;;)switch(s){case 0:m=A.m(t.N,t.z)
 m.i(0,"map",c)
 m.i(0,"char_id",b)
-m.i(0,"build","917483571-1225-132116")
+m.i(0,"build","d789c0fe4-1225-171619")
 if(a!=null)m.i(0,"channel",a)
 s=3
 return A.f(A.j9("zone_ticket",m),$async$cvr)
@@ -193438,7 +193438,7 @@ s=$.r2()
 return new A.QK(q,r,s.b,s.gdg(s),null)},
 $S:867}
 A.bN_.prototype={
-$2(a,b){var s,r,q,p,o,n="917483571-1225-132116",m=$.bq().gec()
+$2(a,b){var s,r,q,p,o,n="d789c0fe4-1225-171619",m=$.bq().gec()
 if(!m.y1&&!m.b3)return B.w
 if(m.b3)return A.cUh(m.aU,m.M,!1,new A.bMW(m),!1,!0,!1)
 s=m.y2
@@ -193888,7 +193888,7 @@ if(!p.e)if(p.d==="yes")o=!(p.a.length!==0&&p.b.length!==0)
 if(o){s=1
 break}p.f=p.e=!0
 s=3
-return A.f(p.c.yr(0,p.a,p.b,"917483571-1225-132116"),$async$Ea)
+return A.f(p.c.yr(0,p.a,p.b,"d789c0fe4-1225-171619"),$async$Ea)
 case 3:case 1:return A.r(q,r)}})
 return A.t($async$Ea,r)},
 oz(a,b){var s,r,q=this
@@ -195488,7 +195488,7 @@ j===$&&A.c()
 n.cx=new A.ic(j,A.y(j).j("ic<1>")).q2(n.gaVY(),new A.bC_(n),new A.bC0(n))
 j=A.m(t.N,t.z)
 j.i(0,"proto",6)
-j.i(0,"build","917483571-1225-132116")
+j.i(0,"build","d789c0fe4-1225-171619")
 j.i(0,"pvp",1)
 j.i(0,"lessons",A.a(["village"],t.s))
 if(a.length!==0)j.i(0,"char_id",a)
@@ -256730,4 +256730,4 @@ return}var s=document.scripts
 function onLoad(b){for(var q=0;q<s.length;++q){s[q].removeEventListener("load",onLoad,false)}a(b.target)}for(var r=0;r<s.length;++r){s[r].addEventListener("load",onLoad,false)}})(function(a){v.currentScript=a
 var s=A.ckt
 if(typeof dartMainRunner==="function"){dartMainRunner(s,[])}else{s([])}})})()
-//# sourceMappingURL=main.917483571-1225-132116.dart.js.map
+//# sourceMappingURL=main.d789c0fe4-1225-171619.dart.js.map
