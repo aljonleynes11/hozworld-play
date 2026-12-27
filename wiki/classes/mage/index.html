@@ -1138,7 +1138,7 @@
 <td>1–3</td>
 <td>2</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
-<td>gap_close(2) · damage(2-3) · zone(plus1, 2 turns, foes, start: status(<a href="../../statuses/#burn">burn</a> 2x1)) · range cannot be modified</td>
+<td>when(dist 2+: gap_close(2)) · damage(2-3) · zone(plus1, 2 turns, foes, start: status(<a href="../../statuses/#burn">burn</a> 2x1)) · range cannot be modified</td>
 </tr>
 <tr>
 <td>10</td>
@@ -1266,7 +1266,7 @@
 <h2 id="flame-dash"><img alt="" src="../../img/skill_bolt.png" width="32" /> Flame Dash</h2>
 <p>Dashes up to 2 tiles to a foe and strikes it with the staff. The ground where you land burns for 2 turns: a foe that starts its turn there burns.</p>
 <ul>
-<li>Effects: gap_close(2) · damage(2-3) · zone(plus1, 2 turns, foes, start: status(<a href="../../statuses/#burn">burn</a> 2x1)) · range cannot be modified</li>
+<li>Effects: when(dist 2+: gap_close(2)) · damage(2-3) · zone(plus1, 2 turns, foes, start: status(<a href="../../statuses/#burn">burn</a> 2x1)) · range cannot be modified</li>
 <li>Scales with: int x0.225, lvl x0.53</li>
 </ul>
 <p><img alt="Flame Dash effect" src="../../img/fx_vfx_flame_dash_hit.gif" /></p>
