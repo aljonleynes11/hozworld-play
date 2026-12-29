@@ -1178,7 +1178,7 @@
 <td>0–3</td>
 <td>5</td>
 <td><span class="hz-el" style="background:#ff9f43;color:#111;padding:0 6px;border-radius:4px;font-weight:600;white-space:nowrap">Fire</span></td>
-<td>around(2) · shield_bonus(5%) · around(2)</td>
+<td>around(2) · shield_bonus(5%, target) · around(2)</td>
 </tr>
 <tr>
 <td>14</td>
@@ -1213,13 +1213,13 @@
 </tbody>
 </table>
 <h2 id="judgment"><img alt="" src="../../img/skill_sword.png" width="32" /> Judgment</h2>
-<p>A searing bolt with the force of your arm behind it. It also shields you a little.</p>
+<p>A searing strike from above. It also shields you a little.</p>
 <ul>
 <li>Effects: damage(6-8) · shield_bonus(2%)</li>
 <li>Scales with: int x1.0, lvl x0.35</li>
 </ul>
 <h2 id="mending-tide"><img alt="" src="../../img/skill_sword.png" width="32" /> Mending Tide</h2>
-<p>A cool tide that mends an ally, or crashes on a foe.</p>
+<p>A cool tide that mends an ally (or you), or crashes on a foe.</p>
 <ul>
 <li>Effects: when(allies: heal_magic(9%)) · when(foes: damage(16-18))</li>
 <li>Scales with: luk x1.0, lvl x0.25</li>
@@ -1250,7 +1250,7 @@
 <li>Scales with: luk x0.1625, lvl x0.43</li>
 </ul>
 <h2 id="radiant-ray"><img alt="" src="../../img/skill_sword.png" width="32" /> Radiant Ray</h2>
-<p>A rushing gust down a line of 5 tiles from you toward the aimed tile. Foes in it are pushed 1 tile back (+8 on collision).</p>
+<p>A rushing gust down a line of 5 tiles from you toward the aimed tile. Every unit in it (allies too) takes air damage and is pushed 1 tile back (+8 on collision).</p>
 <ul>
 <li>Effects: area(line(5))</li>
 <li>Scales with: agi x0.94, lvl x0.3</li>
@@ -1285,21 +1285,21 @@
 <li>Scales with: lvl x0.5</li>
 </ul>
 <h2 id="aegis"><img alt="" src="../../img/skill_book.png" width="32" /> Aegis</h2>
-<p>Raises the aegis: you and every ally within 2 gain a shield, and every foe within 2 takes fire damage.</p>
+<p>Raises the aegis: the target ally (or you) + allies within 2 gain a shield, and every foe within 2 of the target takes fire damage.</p>
 <ul>
-<li>Effects: around(2) · shield_bonus(5%) · around(2)</li>
+<li>Effects: around(2) · shield_bonus(5%, target) · around(2)</li>
 <li>Scales with: int x1.9, lvl x0.4</li>
 </ul>
 <p><img alt="Aegis effect" src="../../img/fx_vfx_holy_sigil.gif" /></p>
 <h2 id="miracle"><img alt="" src="../../img/skill_heart.png" width="32" /> Miracle</h2>
-<p>A miracle: you and every ally within 3 are healed, and every foe within 3 takes water damage.</p>
+<p>A miracle: the target ally (or you) + allies within 3 are healed, and every foe within 3 of the target takes water damage.</p>
 <ul>
 <li>Effects: heal_magic(8%) · around(3) · around(3)</li>
 <li>Scales with: luk x1.8, lvl x0.3</li>
 </ul>
 <p><img alt="Miracle effect" src="../../img/fx_vfx_holy_wave.gif" /></p>
 <h2 id="rapture"><img alt="" src="../../img/skill_staff.png" width="32" /> Rapture</h2>
-<p>A gust seizes every unit within 3 tiles of the target (allies too) and drags it in; each one that hits something takes collision damage.</p>
+<p>A gust seizes every unit within 3 tiles of the target (allies too, not you) and drags it in; each one that hits something takes collision damage, and the target also takes direct air damage.</p>
 <ul>
 <li>Effects: pull_in(r3, collide 12) · damage(4-6)</li>
 <li>Scales with: agi x2.03, lvl x0.35</li>
