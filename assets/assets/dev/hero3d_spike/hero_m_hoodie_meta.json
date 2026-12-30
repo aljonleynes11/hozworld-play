@@ -1,0 +1,363 @@
+{
+  "name": "hero_m_hoodie",
+  "source": {
+    "vrm": "E:/hoz3d/gvrm/models/hoz_m_hoodie.vrm",
+    "animations": {
+      "ual1": "E:/Tools/anim_src/ual/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx",
+      "ual2": "E:/Tools/anim_src/ual2/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
+    },
+    "licenses": "VRoid model (owner asset); Quaternius UAL1/UAL2 CC0"
+  },
+  "bytes": 941172,
+  "mb": 0.898,
+  "triangles": 8451,
+  "vertices": 7096,
+  "joints": 93,
+  "skins": 1,
+  "facing": "+Z",
+  "up": "+Y",
+  "units": "meters",
+  "fps": 24,
+  "decimatedFrom": {
+    "triangles": 42864,
+    "joints": 110,
+    "materials": 14
+  },
+  "materials": [
+    "part_face",
+    "part_face_eye_iris",
+    "part_face_eye_highlight",
+    "part_face_eye_white",
+    "part_face_brow",
+    "part_face_eyelash",
+    "part_face_eyeline",
+    "part_skin",
+    "part_hair",
+    "part_hair_back",
+    "part_jacket",
+    "part_pants",
+    "part_shoes"
+  ],
+  "materialRoles": {
+    "part_hair": "hair (front/top strands)",
+    "part_hair_back": "hair (back cap, alpha mask)",
+    "part_skin": "body skin (arms, legs, neck, hands)",
+    "part_jacket": "hoodie (tops/cloth)",
+    "part_pants": "pants (bottoms/cloth)",
+    "part_shoes": "shoes",
+    "part_face": "face skin",
+    "part_face_eye_iris": "eye iris (alpha blend)",
+    "part_face_eye_highlight": "eye highlight (alpha blend)",
+    "part_face_eye_white": "eye white",
+    "part_face_brow": "eyebrows (alpha blend)",
+    "part_face_eyelash": "eyelashes (alpha blend)",
+    "part_face_eyeline": "eyeliner (alpha blend)",
+    "part_shirt": null
+  },
+  "tintGroups": {
+    "hair": [
+      "part_hair",
+      "part_hair_back"
+    ],
+    "skin": [
+      "part_skin"
+    ],
+    "jacket": [
+      "part_jacket"
+    ],
+    "pants": [
+      "part_pants"
+    ],
+    "shoes": [
+      "part_shoes"
+    ],
+    "face": [
+      "part_face",
+      "part_face_eye_iris",
+      "part_face_eye_highlight",
+      "part_face_eye_white",
+      "part_face_brow",
+      "part_face_eyelash",
+      "part_face_eyeline"
+    ]
+  },
+  "note": "This VRoid hoodie model has no separate shirt material: the Tops mesh is one hoodie and is named part_jacket. Materials use KHR_materials_unlit + embedded baseColorTexture.",
+  "animations": [
+    {
+      "name": "idle",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 279,
+      "samplers": 279,
+      "source": "ual1:Idle_Loop",
+      "sourceDurationSec": 2.5,
+      "lean": 0.5,
+      "legpose": 0.3,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "durationSec": 0.666667,
+      "keyframes": 17,
+      "channels": 279,
+      "samplers": 279,
+      "source": "ual1:Sprint_Loop",
+      "sourceDurationSec": 0.666667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true
+    },
+    {
+      "name": "slash",
+      "durationSec": 0.416667,
+      "keyframes": 11,
+      "channels": 279,
+      "samplers": 279,
+      "source": "ual2:Sword_Regular_A",
+      "sourceDurationSec": 0.433333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false
+    }
+  ],
+  "textures": [
+    {
+      "name": "part_face",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 14486,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_04",
+        "material": "N00_000_00_Face_00_SKIN (Instance)",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 348311
+      }
+    },
+    {
+      "name": "part_face_eye_iris",
+      "width": 256,
+      "height": 128,
+      "mime": "image/png",
+      "bytes": 12820,
+      "alphaMode": "BLEND",
+      "transparentPixels": 27514,
+      "source": {
+        "image": "_02",
+        "material": "N00_000_00_EyeIris_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 109959
+      }
+    },
+    {
+      "name": "part_face_eye_highlight",
+      "width": 256,
+      "height": 128,
+      "mime": "image/png",
+      "bytes": 630,
+      "alphaMode": "BLEND",
+      "transparentPixels": 32756,
+      "source": {
+        "image": "_03",
+        "material": "N00_000_00_EyeHighlight_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 11206
+      }
+    },
+    {
+      "name": "part_face_eye_white",
+      "width": 256,
+      "height": 128,
+      "mime": "image/jpeg",
+      "bytes": 3513,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_06",
+        "material": "N00_000_00_EyeWhite_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 173277
+      }
+    },
+    {
+      "name": "part_face_brow",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 4152,
+      "alphaMode": "BLEND",
+      "transparentPixels": 16290,
+      "source": {
+        "image": "_07",
+        "material": "N00_000_00_FaceBrow_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 35100
+      }
+    },
+    {
+      "name": "part_face_eyelash",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 1077,
+      "alphaMode": "BLEND",
+      "transparentPixels": 16334,
+      "source": {
+        "image": "_08",
+        "material": "N00_000_00_FaceEyelash_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 7595
+      }
+    },
+    {
+      "name": "part_face_eyeline",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 8803,
+      "alphaMode": "BLEND",
+      "transparentPixels": 14782,
+      "source": {
+        "image": "_09",
+        "material": "N00_000_00_FaceEyeline_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 46511
+      }
+    },
+    {
+      "name": "part_skin",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 34807,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_10",
+        "material": "N00_000_00_Body_00_SKIN (Instance)",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 933873
+      }
+    },
+    {
+      "name": "part_hair",
+      "width": 256,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 9753,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_16",
+        "material": "N00_000_Hair_00_HAIR (Instance)",
+        "width": 512,
+        "height": 1024,
+        "bytes": 260094
+      }
+    },
+    {
+      "name": "part_hair_back",
+      "width": 512,
+      "height": 512,
+      "mime": "image/png",
+      "bytes": 54733,
+      "alphaMode": "MASK",
+      "transparentPixels": 142026,
+      "source": {
+        "image": "_12",
+        "material": "N00_000_00_HairBack_00_HAIR (Instance)",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 174557
+      }
+    },
+    {
+      "name": "part_jacket",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 49881,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_13",
+        "material": "N00_005_01_Tops_01_CLOTH (Instance)",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2430073
+      }
+    },
+    {
+      "name": "part_pants",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 39826,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_14",
+        "material": "N00_001_01_Bottoms_01_CLOTH (Instance)",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1413617
+      }
+    },
+    {
+      "name": "part_shoes",
+      "width": 256,
+      "height": 256,
+      "mime": "image/jpeg",
+      "bytes": 11493,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_15",
+        "material": "N00_004_01_Shoes_01_CLOTH (Instance)",
+        "width": 512,
+        "height": 512,
+        "bytes": 167672
+      }
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_unlit"
+  ],
+  "keyframesNote": "keyframes = maximum sampled keyframes on any channel (24 fps, duration*24 + 1). Constant channels may be reduced to 2 keys by the exporter, so every animation still drives all 93 bones on every switch.",
+  "target": {
+    "maxBytes": 1048576.0,
+    "triangleRange": [
+      4000,
+      9000
+    ],
+    "maxJoints": 128,
+    "maxTextureEdge": 512
+  },
+  "bounds": {
+    "min": [
+      -0.7511,
+      0.0,
+      -0.1723
+    ],
+    "max": [
+      0.7511,
+      1.7028,
+      0.1657
+    ]
+  },
+  "idleBounds": {
+    "minY": -0.0,
+    "maxY": 1.7152,
+    "height": 1.7152
+  }
+}

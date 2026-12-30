@@ -1,0 +1,1006 @@
+{
+  "generatedBy": "tool/hero3d_spike/export_weapons_glb.py",
+  "heroSource": "hoz_world/assets/dev/hero3d_spike/hero_m_hoodie_full.glb (read-only)",
+  "units": "meters",
+  "up": "+Y",
+  "facing": "+Z",
+  "materialContract": "KHR_materials_unlit + embedded baseColorTexture (PNG <= 256 px)",
+  "rigContract": "Every weapon GLB mesh is authored in the target hand bone local frame (glTF Y-up). Parent the weapon node under handBone with offset [0,0,0], rotationEulerDeg [0,0,0], quaternion [0,0,0,1], scale 1.0. The grip sits at palmCenterLocal inside the fist; the canonical orientation before the hand bake was: grip at (0,0,0), +Y along blade/staff/limbs, +Z front/cutting edge/bow belly.",
+  "handPalmCentersLocal": {
+    "J_Bip_R_Hand": [
+      -0.04862,
+      -0.00778,
+      0.00169
+    ],
+    "J_Bip_L_Hand": [
+      0.04862,
+      -0.00778,
+      0.00169
+    ]
+  },
+  "weapons": {
+    "sword": {
+      "file": "sword.glb",
+      "bytes": 67320,
+      "kb": 65.7,
+      "triangles": 513,
+      "vertices": 1539,
+      "lengthM": 0.95,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -0.89443,
+          0.0,
+          0.44721
+        ],
+        "frontOrEdge": [
+          0.44721,
+          0.0,
+          0.89443
+        ],
+        "width": [
+          0.0,
+          1.0,
+          -0.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); blade +Y; flat face normal +Z",
+        "gripFractionFromPommel": 0.15,
+        "scaleFromSource": 0.190929,
+        "boundsMin": [
+          -0.0766,
+          -0.1425,
+          -0.0206
+        ],
+        "boundsMax": [
+          0.0766,
+          0.8075,
+          0.0206
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.0,
+            -0.894427,
+            0.447214,
+            -0.048623
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.007783
+          ],
+          [
+            -0.0,
+            0.447214,
+            0.894427,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 16623,
+        "materials": [
+          "brass",
+          "steel",
+          "steel_light",
+          "wood",
+          "wood_dark"
+        ],
+        "toonColours": 153
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/LongSword.obj",
+      "sourcePack": "Quaternius Medieval Weapon Pack (quaternius_2016/MedievalPack)",
+      "notes": "Long sword: grip 15% from pommel, blade along +Y, warm steel blade + wooden hilt + brass guard/pommel."
+    },
+    "dagger": {
+      "file": "dagger.glb",
+      "bytes": 74412,
+      "kb": 72.7,
+      "triangles": 607,
+      "vertices": 1821,
+      "lengthM": 0.48,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -0.89443,
+          0.0,
+          0.44721
+        ],
+        "frontOrEdge": [
+          0.44721,
+          0.0,
+          0.89443
+        ],
+        "width": [
+          0.0,
+          1.0,
+          -0.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); blade +Y; flat face normal +Z",
+        "gripFractionFromPommel": 0.15,
+        "scaleFromSource": 0.224762,
+        "boundsMin": [
+          -0.062,
+          -0.072,
+          -0.0184
+        ],
+        "boundsMax": [
+          0.0606,
+          0.408,
+          0.0184
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.0,
+            -0.894427,
+            0.447214,
+            -0.048623
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.007783
+          ],
+          [
+            -0.0,
+            0.447214,
+            0.894427,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 14682,
+        "materials": [
+          "brass",
+          "leather",
+          "leather_dark",
+          "steel",
+          "steel_light"
+        ],
+        "toonColours": 165
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/Dagger.obj",
+      "sourcePack": "Quaternius Medieval Weapon Pack (quaternius_2016/MedievalPack)",
+      "notes": "Dagger: grip 15% from pommel, blade along +Y, steel blade + brass guard/pommel + wrapped leather grip."
+    },
+    "bow": {
+      "file": "bow.glb",
+      "bytes": 26536,
+      "kb": 25.9,
+      "triangles": 178,
+      "vertices": 534,
+      "lengthM": 1.05,
+      "handBone": "J_Bip_L_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          0.0,
+          -0.70711,
+          0.70711
+        ],
+        "frontOrEdge": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "width": [
+          -0.0,
+          0.70711,
+          0.70711
+        ]
+      },
+      "canonical": {
+        "description": "centre grip at (0,0,0); limbs +Y/-Y; front +Z",
+        "gripFractionFromPommel": 0.5,
+        "scaleFromSource": 0.31547,
+        "boundsMin": [
+          -0.0277,
+          -0.525,
+          -0.1148
+        ],
+        "boundsMax": [
+          0.0277,
+          0.525,
+          0.0709
+        ],
+        "handLocalFromCanonical": [
+          [
+            -0.0,
+            0.0,
+            1.0,
+            0.048623
+          ],
+          [
+            0.707107,
+            -0.707107,
+            0.0,
+            -0.007783
+          ],
+          [
+            0.707107,
+            0.707107,
+            0.0,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 8016,
+        "materials": [
+          "brass",
+          "ivory",
+          "leather",
+          "string",
+          "wood",
+          "wood_light"
+        ],
+        "toonColours": 119
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/bow_1.obj",
+      "sourcePack": "System G6 2020 Medieval Weapon Pack (systemg6_2020/bow_1)",
+      "notes": "Bow: centre grip at (0,0,0), limbs along +Y / -Y, bow belly facing +Z (away from palm). Warm wood limbs, leather grip, ivory tips and a thin ivory string strip."
+    },
+    "staff": {
+      "file": "staff.glb",
+      "bytes": 19088,
+      "kb": 18.6,
+      "triangles": 120,
+      "vertices": 360,
+      "lengthM": 1.45,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          0.83246,
+          0.51026,
+          0.21599
+        ],
+        "frontOrEdge": [
+          -0.12076,
+          -0.21338,
+          0.96948
+        ],
+        "width": [
+          0.54077,
+          -0.83313,
+          -0.11601
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); orb head +Y; crescent front +Z",
+        "gripFractionFromPommel": 0.45,
+        "scaleFromSource": 0.572757,
+        "boundsMin": [
+          -0.1963,
+          -0.6525,
+          -0.0517
+        ],
+        "boundsMax": [
+          0.1893,
+          0.7975,
+          0.0517
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.540773,
+            0.832456,
+            -0.120757,
+            -0.048623
+          ],
+          [
+            -0.833131,
+            0.510259,
+            -0.213375,
+            -0.007783
+          ],
+          [
+            -0.116008,
+            0.215994,
+            0.969479,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 6132,
+        "materials": [
+          "brass",
+          "gold",
+          "leather",
+          "leather_dark",
+          "ruby",
+          "wood",
+          "wood_light"
+        ],
+        "toonColours": 96
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/Tools/anim_src/weapons/oga_rpg_items/staff.obj",
+      "sourcePack": "OpenGameArt RPG Items pack (oga_rpg_items)",
+      "notes": "Staff: grip at 45% from pommel, orb head along +Y; dark wood shaft, leather wrap, gold crescent head with ruby orb."
+    },
+    "mace": {
+      "file": "mace.glb",
+      "bytes": 21672,
+      "kb": 21.2,
+      "triangles": 84,
+      "vertices": 252,
+      "lengthM": 0.78,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -0.89443,
+          0.0,
+          0.44721
+        ],
+        "frontOrEdge": [
+          0.44721,
+          0.0,
+          0.89443
+        ],
+        "width": [
+          0.0,
+          1.0,
+          -0.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); spiked head +Y; front +Z",
+        "gripFractionFromPommel": 0.15,
+        "scaleFromSource": 0.465646,
+        "boundsMin": [
+          -0.1047,
+          -0.117,
+          -0.1047
+        ],
+        "boundsMax": [
+          0.1047,
+          0.663,
+          0.1047
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.0,
+            -0.894427,
+            0.447214,
+            -0.048623
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.007783
+          ],
+          [
+            -0.0,
+            0.447214,
+            0.894427,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 12172,
+        "materials": [
+          "brass",
+          "leather",
+          "steel",
+          "steel_light",
+          "wood"
+        ],
+        "toonColours": 64
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/mace_1.obj",
+      "sourcePack": "System G6 2020 Medieval Weapon Pack (medieval_weapon_pack)",
+      "notes": "One-handed mace: grip near pommel, spiked steel head along +Y, wooden haft with leather wrap and brass collar."
+    },
+    "shield": {
+      "file": "shield.glb",
+      "bytes": 43204,
+      "kb": 42.2,
+      "triangles": 260,
+      "vertices": 780,
+      "lengthM": 0.58,
+      "handBone": "J_Bip_L_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04638,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "frontOrEdge": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "width": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "canonical": {
+        "description": "back handle at (0,0,0); face normal +Z; top +Y",
+        "gripFractionFromPommel": 0.5,
+        "scaleFromSource": 1.0,
+        "boundsMin": [
+          -0.2844,
+          -0.2844,
+          -0.011
+        ],
+        "boundsMax": [
+          0.2844,
+          0.2844,
+          0.125
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.0,
+            -1.0,
+            0.0,
+            -0.046377
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            -0.007783
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 16798,
+        "materials": [
+          "brass",
+          "gold",
+          "iron",
+          "leather",
+          "shield_blue",
+          "steel",
+          "steel_dark",
+          "wood",
+          "wood_dark",
+          "wood_light"
+        ],
+        "toonColours": 156
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/Tools/anim_src/weapons/oga_rpg_items/shield.obj",
+      "sourcePack": "OpenGameArt RPG Items pack (oga_rpg_items)",
+      "notes": "Round shield: back handle at (0,0,0), shield face outward +Z, top +Y; clean 16-gon round shield rebuilt at the source's 0.58 m size (the OGA shield.obj projection has top/bottom wedge holes that read as a broken star mesh): alternating wooden staves, blue painted ring, gold boss, steel rim, dark back with leather grip bar and iron posts."
+    },
+    "axe": {
+      "file": "axe.glb",
+      "bytes": 49920,
+      "kb": 48.8,
+      "triangles": 297,
+      "vertices": 891,
+      "lengthM": 0.78,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "frontOrEdge": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "width": [
+          -0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); head +Y; cutting edge +Z",
+        "gripFractionFromPommel": 0.18,
+        "scaleFromSource": 0.24844,
+        "boundsMin": [
+          -0.0351,
+          -0.1404,
+          -0.1474
+        ],
+        "boundsMax": [
+          0.0351,
+          0.6396,
+          0.2693
+        ],
+        "handLocalFromCanonical": [
+          [
+            -0.0,
+            -1.0,
+            0.0,
+            -0.048623
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            -0.007783
+          ],
+          [
+            -0.0,
+            0.0,
+            -1.0,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 19971,
+        "materials": [
+          "iron",
+          "leather_dark",
+          "steel",
+          "steel_dark",
+          "steel_light",
+          "wood"
+        ],
+        "toonColours": 157
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/Tools/anim_src/weapons/quaternius_2016/MedievalPack/OBJ/SimpleAxe.obj",
+      "sourcePack": "Quaternius Medieval Weapon Pack (quaternius_2016/MedievalPack)",
+      "notes": "Hand axe: grip low on the wooden haft, head at +Y, bright cutting edge facing +Z, dark iron back spike."
+    },
+    "pickaxe": {
+      "file": "pickaxe.glb",
+      "bytes": 65176,
+      "kb": 63.6,
+      "triangles": 446,
+      "vertices": 1338,
+      "lengthM": 0.82,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "frontOrEdge": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "width": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); pick head +Y; spikes along +/-X",
+        "gripFractionFromPommel": 0.22,
+        "scaleFromSource": 0.050388,
+        "boundsMin": [
+          -0.4411,
+          -0.1804,
+          -0.0626
+        ],
+        "boundsMax": [
+          0.4316,
+          0.6396,
+          0.0294
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.0,
+            -1.0,
+            0.0,
+            -0.048623
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            -0.007783
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 20903,
+        "materials": [
+          "brass",
+          "iron",
+          "leather",
+          "leather_dark",
+          "steel",
+          "steel_light",
+          "wood",
+          "wood_dark"
+        ],
+        "toonColours": 216
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/pickaxe.obj",
+      "sourcePack": "OpenGameArt Low Poly Tools pack (oga_tools)",
+      "notes": "Pickaxe: grip low on the wooden handle, steel pick head at +Y, bright tips along +/-X, leather wrap and iron butt."
+    },
+    "fishingrod": {
+      "file": "fishingrod.glb",
+      "bytes": 47352,
+      "kb": 46.2,
+      "triangles": 380,
+      "vertices": 1140,
+      "lengthM": 1.4,
+      "handBone": "J_Bip_R_Hand",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationEulerDeg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1.0,
+      "bakedInHandLocal": true,
+      "gripCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "palmCenterHandLocal": [
+        -0.04862,
+        -0.00778,
+        0.00169
+      ],
+      "handLocalAxes": {
+        "bladeOrHead": [
+          -0.70711,
+          0.70711,
+          0.0
+        ],
+        "frontOrEdge": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "width": [
+          0.70711,
+          0.70711,
+          -0.0
+        ]
+      },
+      "canonical": {
+        "description": "grip at (0,0,0); rod tip +Y; guides +Z",
+        "gripFractionFromPommel": 0.1,
+        "scaleFromSource": 0.704502,
+        "boundsMin": [
+          -0.101,
+          -0.14,
+          -0.0423
+        ],
+        "boundsMax": [
+          0.0305,
+          1.26,
+          0.0423
+        ],
+        "handLocalFromCanonical": [
+          [
+            0.707107,
+            -0.707107,
+            0.0,
+            -0.048623
+          ],
+          [
+            0.707107,
+            0.707107,
+            0.0,
+            -0.007783
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0,
+            0.001687
+          ]
+        ]
+      },
+      "texture": {
+        "width": 256,
+        "height": 256,
+        "mime": "image/png",
+        "bytes": 9406,
+        "materials": [
+          "bamboo",
+          "brass",
+          "leather",
+          "wood_light"
+        ],
+        "toonColours": 76
+      },
+      "material": "KHR_materials_unlit + embedded baseColorTexture",
+      "license": "CC0",
+      "source": "E:/hoz3d/gvrm/props/fishingrod.obj",
+      "sourcePack": "OpenGameArt fishing rod pack (oga_fishingrod)",
+      "notes": "Fishing rod: handle grip near the butt, flexible wand and tip along +Y, bamboo/warm wood shaft, leather grip, brass line guides (duplicate source shells removed)."
+    }
+  }
+}

@@ -1,5 +1,174 @@
 {
   "schema": 3,
   "package": "hoz_world",
-  "entries": []
+  "entries": [
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/f_bob",
+      "file": "scene.f_bob.a9e65b4f.fsceneb",
+      "stamp": "2a4cf523259f76d2",
+      "source": "assets/dev/hero3d_spike/hairs/f_bob.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/f_bun",
+      "file": "scene.f_bun.ae7fb5e1.fsceneb",
+      "stamp": "0d6655fa6600ccf6",
+      "source": "assets/dev/hero3d_spike/hairs/f_bun.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/f_long",
+      "file": "scene.f_long.2648c7c9.fsceneb",
+      "stamp": "5246dccfc519579e",
+      "source": "assets/dev/hero3d_spike/hairs/f_long.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/f_pony",
+      "file": "scene.f_pony.96e68ad4.fsceneb",
+      "stamp": "c2f34a57caf7f8e4",
+      "source": "assets/dev/hero3d_spike/hairs/f_pony.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/m_classic",
+      "file": "scene.m_classic.630d7eb5.fsceneb",
+      "stamp": "85e6b023073b5120",
+      "source": "assets/dev/hero3d_spike/hairs/m_classic.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/m_fluffy",
+      "file": "scene.m_fluffy.fb78a3d2.fsceneb",
+      "stamp": "e90ad44433c1440f",
+      "source": "assets/dev/hero3d_spike/hairs/m_fluffy.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/m_messy",
+      "file": "scene.m_messy.14de05f7.fsceneb",
+      "stamp": "3785d7c89b52b32d",
+      "source": "assets/dev/hero3d_spike/hairs/m_messy.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hairs/m_short",
+      "file": "scene.m_short.4be18aca.fsceneb",
+      "stamp": "d25c1d641fd4dfe2",
+      "source": "assets/dev/hero3d_spike/hairs/m_short.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_f_hoodie_full",
+      "file": "scene.hero_f_hoodie_full.2436d898.fsceneb",
+      "stamp": "26d63527b81f9c8c",
+      "source": "assets/dev/hero3d_spike/hero_f_hoodie_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_f_tee_full",
+      "file": "scene.hero_f_tee_full.4199dc30.fsceneb",
+      "stamp": "24f21bbe0ae784f4",
+      "source": "assets/dev/hero3d_spike/hero_f_tee_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_f_uniform_full",
+      "file": "scene.hero_f_uniform_full.764ce30d.fsceneb",
+      "stamp": "79fe1553ed6d1480",
+      "source": "assets/dev/hero3d_spike/hero_f_uniform_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_m_hoodie",
+      "file": "scene.hero_m_hoodie.572db794.fsceneb",
+      "stamp": "abda5f8f8b9fee7c",
+      "source": "assets/dev/hero3d_spike/hero_m_hoodie.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_m_hoodie_full",
+      "file": "scene.hero_m_hoodie_full.7966e10e.fsceneb",
+      "stamp": "66e0257a3526db0b",
+      "source": "assets/dev/hero3d_spike/hero_m_hoodie_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_m_tee_full",
+      "file": "scene.hero_m_tee_full.6379dea2.fsceneb",
+      "stamp": "6b43038897d253bb",
+      "source": "assets/dev/hero3d_spike/hero_m_tee_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/hero_m_uniform_full",
+      "file": "scene.hero_m_uniform_full.6a6d44b0.fsceneb",
+      "stamp": "d7e8341b377f8793",
+      "source": "assets/dev/hero3d_spike/hero_m_uniform_full.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/axe",
+      "file": "scene.axe.20991024.fsceneb",
+      "stamp": "932065b2158ff6d4",
+      "source": "assets/dev/hero3d_spike/weapons/axe.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/bow",
+      "file": "scene.bow.2b878200.fsceneb",
+      "stamp": "144098dabf6fe38d",
+      "source": "assets/dev/hero3d_spike/weapons/bow.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/dagger",
+      "file": "scene.dagger.0832abd5.fsceneb",
+      "stamp": "6eae94b19266fde5",
+      "source": "assets/dev/hero3d_spike/weapons/dagger.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/fishingrod",
+      "file": "scene.fishingrod.031a9c70.fsceneb",
+      "stamp": "c67544b45097675d",
+      "source": "assets/dev/hero3d_spike/weapons/fishingrod.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/mace",
+      "file": "scene.mace.222afbb4.fsceneb",
+      "stamp": "0a40eda85e944ce5",
+      "source": "assets/dev/hero3d_spike/weapons/mace.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/pickaxe",
+      "file": "scene.pickaxe.2313eff8.fsceneb",
+      "stamp": "61b50c0074a7ff80",
+      "source": "assets/dev/hero3d_spike/weapons/pickaxe.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/shield",
+      "file": "scene.shield.42621a5c.fsceneb",
+      "stamp": "6cb53d6ab965c406",
+      "source": "assets/dev/hero3d_spike/weapons/shield.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/staff",
+      "file": "scene.staff.937bfe82.fsceneb",
+      "stamp": "cf9e909e79d40236",
+      "source": "assets/dev/hero3d_spike/weapons/staff.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/dev/hero3d_spike/weapons/sword",
+      "file": "scene.sword.4339985e.fsceneb",
+      "stamp": "15a83c62b05729e1",
+      "source": "assets/dev/hero3d_spike/weapons/sword.glb"
+    }
+  ]
 }

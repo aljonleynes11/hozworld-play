@@ -6133,6 +6133,18 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/market_board.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/market_sell.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/market_yours.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/menu.png": {
       "w": 64,
       "h": 64
@@ -6157,6 +6169,10 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/pvp_forfeit.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/quests.png": {
       "w": 64,
       "h": 64
@@ -6177,11 +6193,19 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/shared_vault.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/shop.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/show.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/silver_price.png": {
       "w": 64,
       "h": 64
     },
@@ -6202,6 +6226,10 @@
       "h": 64
     },
     "assets/icons/menu/stats.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/storage_shelves.png": {
       "w": 64,
       "h": 64
     },
@@ -6346,6 +6374,14 @@
       "h": 64
     },
     "assets/icons/menu/tap_soon_5.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/theme_dark.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/theme_light.png": {
       "w": 64,
       "h": 64
     },

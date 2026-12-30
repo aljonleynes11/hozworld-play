@@ -1,0 +1,263 @@
+{
+  "attachBone": "J_Bip_C_Head",
+  "coordinateSpace": "Each hair GLB is a static unskinned mesh in J_Bip_C_Head joint-local coordinates: origin = the canonical bald body (hero_m_hoodie_full.glb / hero_f_hoodie_full.glb) J_Bip_C_Head joint origin, axes = that joint rest frame. Parent the hair node as a child of the J_Bip_C_Head joint node with identity transform.",
+  "order": [
+    "m_classic",
+    "m_short",
+    "m_messy",
+    "m_fluffy",
+    "f_pony",
+    "f_bob",
+    "f_long",
+    "f_bun"
+  ],
+  "hairs": [
+    {
+      "id": "m_classic",
+      "sex": "male",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_m_hoodie.vrm",
+      "file": "m_classic.glb",
+      "bytes": 185988,
+      "triangles": 2178,
+      "baseSrgb": [
+        73,
+        85,
+        99
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1302,
+          -0.0599,
+          -0.1482
+        ],
+        "max": [
+          0.1301,
+          0.2439,
+          0.1422
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "m_short",
+      "sex": "male",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_m_short.vrm",
+      "file": "m_short.glb",
+      "bytes": 213152,
+      "triangles": 2178,
+      "baseSrgb": [
+        123,
+        123,
+        123
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1247,
+          -0.0599,
+          -0.1443
+        ],
+        "max": [
+          0.1293,
+          0.2773,
+          0.1281
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "m_messy",
+      "sex": "male",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_m_wavy.vrm",
+      "file": "m_messy.glb",
+      "bytes": 191268,
+      "triangles": 2179,
+      "baseSrgb": [
+        26,
+        20,
+        32
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1468,
+          -0.0599,
+          -0.1793
+        ],
+        "max": [
+          0.1512,
+          0.287,
+          0.1682
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "m_fluffy",
+      "sex": "male",
+      "sourceVrm": "E:/hoz3d/gvrm/models_g/hoz_m_tee_on_base.vrm",
+      "file": "m_fluffy.glb",
+      "bytes": 181252,
+      "triangles": 2179,
+      "baseSrgb": [
+        58,
+        72,
+        89
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1647,
+          -0.0626,
+          -0.1672
+        ],
+        "max": [
+          0.1645,
+          0.2535,
+          0.1426
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "f_pony",
+      "sex": "female",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_f2.vrm",
+      "file": "f_pony.glb",
+      "bytes": 181268,
+      "triangles": 2178,
+      "baseSrgb": [
+        109,
+        88,
+        89
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1445,
+          -0.3592,
+          -0.274
+        ],
+        "max": [
+          0.1472,
+          0.2646,
+          0.1465
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "f_bob",
+      "sex": "female",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_f.vrm",
+      "file": "f_bob.glb",
+      "bytes": 191528,
+      "triangles": 2180,
+      "baseSrgb": [
+        109,
+        89,
+        89
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1407,
+          -0.0576,
+          -0.1604
+        ],
+        "max": [
+          0.1367,
+          0.2568,
+          0.1343
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "f_long",
+      "sex": "female",
+      "sourceVrm": "E:/hoz3d/gvrm/models/hoz_f1.vrm",
+      "file": "f_long.glb",
+      "bytes": 186976,
+      "triangles": 2179,
+      "baseSrgb": [
+        108,
+        88,
+        88
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair",
+        "part_hair_back"
+      ],
+      "bounds": {
+        "min": [
+          -0.1453,
+          -0.1987,
+          -0.1608
+        ],
+        "max": [
+          0.1455,
+          0.2603,
+          0.1333
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    },
+    {
+      "id": "f_bun",
+      "sex": "female",
+      "sourceVrm": "E:/hoz3d/gvrm/models_g/hoz_f_tee_on_base.vrm",
+      "file": "f_bun.glb",
+      "bytes": 104916,
+      "triangles": 1898,
+      "baseSrgb": [
+        103,
+        84,
+        84
+      ],
+      "attachBone": "J_Bip_C_Head",
+      "materials": [
+        "part_hair"
+      ],
+      "bounds": {
+        "min": [
+          -0.1628,
+          -0.0221,
+          -0.1391
+        ],
+        "max": [
+          0.1629,
+          0.2554,
+          0.149
+        ]
+      },
+      "coordinateSpace": "J_Bip_C_Head joint-local coordinates (origin = the joint origin, axes = the canonical body joint rest frame; parent the hair node as a child of the J_Bip_C_Head joint node with identity)"
+    }
+  ]
+}
