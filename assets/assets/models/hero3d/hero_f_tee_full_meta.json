@@ -1,0 +1,905 @@
+{
+  "name": "hero_f_tee_full",
+  "fullKit": true,
+  "female": true,
+  "bald": true,
+  "outfit": "tee",
+  "source": {
+    "vrm": "E:/hoz3d/gvrm/models/hoz_f_tee.vrm",
+    "animations": {
+      "ual1": "E:/Tools/anim_src/ual/Animation Library[Standard]/Unreal Engine/AL_Standard.fbx",
+      "ual2": "E:/Tools/anim_src/ual2/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
+    },
+    "licenses": "VRoid model (owner asset); Quaternius UAL1/UAL2 CC0",
+    "bowNote": "bow uses Quaternius UAL1 Pistol_Shoot (clean aim/release); Kevin Iglesias Shot_load/Shot_release FBX (56-bone B-* rig, 25 fps, rotated 0.01-scaled rest pose) was checked and not retargeted"
+  },
+  "bytes": 2309964,
+  "mb": 2.203,
+  "triangles": 5211,
+  "vertices": 3523,
+  "joints": 87,
+  "skins": 1,
+  "facing": "+Z",
+  "up": "+Y",
+  "units": "meters",
+  "fps": 24,
+  "decimatedFrom": {
+    "triangles": 32641,
+    "joints": 106,
+    "materials": 13
+  },
+  "materials": [
+    "part_face",
+    "part_face_eye_iris",
+    "part_face_eye_highlight",
+    "part_face_eye_white",
+    "part_face_brow",
+    "part_face_eyelash",
+    "part_face_eyeline",
+    "part_skin",
+    "part_jacket",
+    "part_pants",
+    "part_shoes"
+  ],
+  "materialRoles": {
+    "part_face": "face skin",
+    "part_face_eye_iris": "eye iris (alpha blend)",
+    "part_face_eye_highlight": "eye highlight (alpha blend)",
+    "part_face_eye_white": "eye white",
+    "part_face_brow": "eyebrows (alpha blend)",
+    "part_face_eyelash": "eyelashes (alpha blend)",
+    "part_face_eyeline": "eyeliner (alpha blend)",
+    "part_skin": "body skin (arms, legs, neck, hands)",
+    "part_jacket": "casual tee (tops/cloth)",
+    "part_pants": "shorts (bottoms/cloth)",
+    "part_shoes": "sneakers (shoes/cloth)",
+    "part_shirt": null
+  },
+  "materialSrgb": {
+    "part_face": [
+      244,
+      214,
+      199
+    ],
+    "part_face_eye_iris": [
+      112,
+      139,
+      148
+    ],
+    "part_face_eye_highlight": [
+      211,
+      244,
+      253
+    ],
+    "part_face_eye_white": [
+      188,
+      173,
+      170
+    ],
+    "part_face_brow": [
+      46,
+      30,
+      28
+    ],
+    "part_face_eyelash": [
+      28,
+      21,
+      20
+    ],
+    "part_face_eyeline": [
+      38,
+      21,
+      18
+    ],
+    "part_skin": [
+      245,
+      221,
+      205
+    ],
+    "part_jacket": [
+      242,
+      197,
+      216
+    ],
+    "part_pants": [
+      79,
+      80,
+      90
+    ],
+    "part_shoes": [
+      154,
+      164,
+      209
+    ]
+  },
+  "tintGroups": {
+    "skin": [
+      "part_skin"
+    ],
+    "jacket": [
+      "part_jacket"
+    ],
+    "pants": [
+      "part_pants"
+    ],
+    "shoes": [
+      "part_shoes"
+    ],
+    "face": [
+      "part_face",
+      "part_face_eye_iris",
+      "part_face_eye_highlight",
+      "part_face_eye_white",
+      "part_face_brow",
+      "part_face_eyelash",
+      "part_face_eyeline"
+    ]
+  },
+  "note": "Female tee outfit (hoz_f_tee.vrm): shorts is part_pants, sneakers are part_shoes; bare legs stay in part_skin (no painted socks); Option A silhouette sculpt applied; modular BALD body: hair geometry removed (swappable hair GLBs attach on J_Bip_C_Head), 12-deg chin-up head tilt baked in all clips; materials use KHR_materials_unlit + embedded baseColorTexture.",
+  "animations": [
+    {
+      "name": "idle",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Idle_Loop",
+      "sourceDurationSec": 2.5,
+      "lean": 0.5,
+      "legpose": 0.3,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4959
+    },
+    {
+      "name": "walk",
+      "durationSec": 1.333333,
+      "keyframes": 33,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Walk_Loop",
+      "sourceDurationSec": 1.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.5053
+    },
+    {
+      "name": "sprint",
+      "durationSec": 0.666667,
+      "keyframes": 17,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Sprint_Loop",
+      "sourceDurationSec": 0.666667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4402
+    },
+    {
+      "name": "push",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Push_Loop",
+      "sourceDurationSec": 2.666667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": true,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.2227
+    },
+    {
+      "name": "sitidle",
+      "durationSec": 1.666667,
+      "keyframes": 41,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Sitting_Idle_Loop",
+      "sourceDurationSec": 1.666667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.2219
+    },
+    {
+      "name": "sitdown",
+      "durationSec": 1.291667,
+      "keyframes": 32,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Sitting_Enter",
+      "sourceDurationSec": 1.3,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4832
+    },
+    {
+      "name": "slash",
+      "durationSec": 0.416667,
+      "keyframes": 11,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Sword_Regular_A",
+      "sourceDurationSec": 0.433333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4797
+    },
+    {
+      "name": "punch",
+      "durationSec": 1.0,
+      "keyframes": 25,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Punch_Cross",
+      "sourceDurationSec": 1.0,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.445
+    },
+    {
+      "name": "cast",
+      "durationSec": 0.5,
+      "keyframes": 13,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Spell_Simple_Shoot",
+      "sourceDurationSec": 0.5,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4669
+    },
+    {
+      "name": "hurt",
+      "durationSec": 0.333333,
+      "keyframes": 9,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Hit_Chest",
+      "sourceDurationSec": 0.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4745
+    },
+    {
+      "name": "stab",
+      "durationSec": 1.5,
+      "keyframes": 37,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Sword_Regular_C",
+      "sourceDurationSec": 2.0,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": true,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4503
+    },
+    {
+      "name": "throw",
+      "durationSec": 1.333333,
+      "keyframes": 33,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:OverhandThrow",
+      "sourceDurationSec": 1.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4827
+    },
+    {
+      "name": "slam",
+      "durationSec": 1.5,
+      "keyframes": 37,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Sword_Heavy_Combo",
+      "sourceDurationSec": 4.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": true,
+      "timeScaled": false,
+      "sourceStartSec": 0.35,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.3892
+    },
+    {
+      "name": "thrust",
+      "durationSec": 1.5,
+      "keyframes": 37,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Sword_Dash",
+      "sourceDurationSec": 1.566667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": true,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4823
+    },
+    {
+      "name": "flurry",
+      "durationSec": 1.5,
+      "keyframes": 37,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Sword_Regular_Combo",
+      "sourceDurationSec": 3.0,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": true,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4797
+    },
+    {
+      "name": "shieldbash",
+      "durationSec": 1.083333,
+      "keyframes": 27,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Shield_Dash",
+      "sourceDurationSec": 1.1,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4776
+    },
+    {
+      "name": "sky",
+      "durationSec": 0.541667,
+      "keyframes": 14,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Spell_Simple_Enter",
+      "sourceDurationSec": 0.533333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4699
+    },
+    {
+      "name": "powerup",
+      "durationSec": 2.083333,
+      "keyframes": 51,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Spell_Simple_Idle_Loop",
+      "sourceDurationSec": 2.1,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4691
+    },
+    {
+      "name": "bow",
+      "durationSec": 0.625,
+      "keyframes": 16,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Pistol_Shoot",
+      "sourceDurationSec": 0.633333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4646
+    },
+    {
+      "name": "jump",
+      "durationSec": 1.333333,
+      "keyframes": 33,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Jump_Start",
+      "sourceDurationSec": 1.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": false,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.5458
+    },
+    {
+      "name": "ninjajump",
+      "durationSec": 2.0,
+      "keyframes": 49,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:NinjaJump_Idle_Loop",
+      "sourceDurationSec": 2.0,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": true,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.3809,
+      "groundMaxY": 1.3894
+    },
+    {
+      "name": "chop",
+      "durationSec": 0.958333,
+      "keyframes": 24,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:TreeChopping_Loop",
+      "sourceDurationSec": 0.966667,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4004
+    },
+    {
+      "name": "gather",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Farm_Harvest",
+      "sourceDurationSec": 2.5,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4768
+    },
+    {
+      "name": "water",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Farm_Watering",
+      "sourceDurationSec": 3.8,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": true,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4714
+    },
+    {
+      "name": "fishidle",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual2:Idle_Lantern_Loop",
+      "sourceDurationSec": 2.5,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": 0.0,
+      "groundMaxY": 1.4692
+    },
+    {
+      "name": "carryidle",
+      "durationSec": 2.5,
+      "keyframes": 61,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Idle_Loop",
+      "sourceDurationSec": 2.5,
+      "lean": 0.5,
+      "legpose": 0.3,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.4959
+    },
+    {
+      "name": "carrywalk",
+      "durationSec": 1.333333,
+      "keyframes": 33,
+      "channels": 261,
+      "samplers": 261,
+      "source": "ual1:Walk_Loop",
+      "sourceDurationSec": 1.333333,
+      "lean": 0.5,
+      "legpose": 1.0,
+      "loop": true,
+      "airborne": false,
+      "trimmed": false,
+      "timeScaled": false,
+      "sourceStartSec": 0.0,
+      "groundMinY": -0.0,
+      "groundMaxY": 1.5053
+    }
+  ],
+  "textures": [
+    {
+      "name": "part_face",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 19505,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_04",
+        "material": "N00_000_00_Face_00_SKIN (Instance)",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 397607
+      }
+    },
+    {
+      "name": "part_face_eye_iris",
+      "width": 256,
+      "height": 128,
+      "mime": "image/png",
+      "bytes": 16458,
+      "alphaMode": "BLEND",
+      "transparentPixels": 27688,
+      "source": {
+        "image": "_02",
+        "material": "N00_000_00_EyeIris_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 178386
+      }
+    },
+    {
+      "name": "part_face_eye_highlight",
+      "width": 256,
+      "height": 128,
+      "mime": "image/png",
+      "bytes": 1904,
+      "alphaMode": "BLEND",
+      "transparentPixels": 32637,
+      "source": {
+        "image": "_03",
+        "material": "N00_000_00_EyeHighlight_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 15484
+      }
+    },
+    {
+      "name": "part_face_eye_white",
+      "width": 256,
+      "height": 128,
+      "mime": "image/jpeg",
+      "bytes": 2875,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_06",
+        "material": "N00_000_00_EyeWhite_00_EYE (Instance)",
+        "width": 1024,
+        "height": 512,
+        "bytes": 146568
+      }
+    },
+    {
+      "name": "part_face_brow",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 3672,
+      "alphaMode": "BLEND",
+      "transparentPixels": 15922,
+      "source": {
+        "image": "_07",
+        "material": "N00_000_00_FaceBrow_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 25767
+      }
+    },
+    {
+      "name": "part_face_eyelash",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 3577,
+      "alphaMode": "BLEND",
+      "transparentPixels": 15896,
+      "source": {
+        "image": "_08",
+        "material": "N00_000_00_FaceEyelash_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 24067
+      }
+    },
+    {
+      "name": "part_face_eyeline",
+      "width": 256,
+      "height": 64,
+      "mime": "image/png",
+      "bytes": 7705,
+      "alphaMode": "BLEND",
+      "transparentPixels": 15004,
+      "source": {
+        "image": "_09",
+        "material": "N00_000_00_FaceEyeline_00_FACE (Instance)",
+        "width": 1024,
+        "height": 256,
+        "bytes": 53460
+      }
+    },
+    {
+      "name": "part_skin",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 37115,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_10",
+        "material": "N00_000_00_Body_00_SKIN (Instance)",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 797506
+      }
+    },
+    {
+      "name": "part_jacket",
+      "width": 256,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 14202,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_12",
+        "material": "N00_004_01_Tops_01_CLOTH (Instance)",
+        "width": 1024,
+        "height": 2048,
+        "bytes": 236664
+      }
+    },
+    {
+      "name": "part_pants",
+      "width": 512,
+      "height": 512,
+      "mime": "image/jpeg",
+      "bytes": 20291,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_13",
+        "material": "N00_001_02_Bottoms_01_CLOTH (Instance)",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 353028
+      }
+    },
+    {
+      "name": "part_shoes",
+      "width": 256,
+      "height": 256,
+      "mime": "image/jpeg",
+      "bytes": 18797,
+      "alphaMode": "OPAQUE",
+      "transparentPixels": 0,
+      "source": {
+        "image": "_14",
+        "material": "N00_005_01_Shoes_01_CLOTH (Instance)",
+        "width": 512,
+        "height": 512,
+        "bytes": 192808
+      }
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_unlit"
+  ],
+  "keyframesNote": "keyframes = maximum sampled keyframes on any channel (24 fps, duration*24 + 1). Constant channels may be reduced to 2 keys by the exporter, so every animation still drives all 87 bones on every switch.",
+  "target": {
+    "maxBytes": 2726297.6,
+    "targetMBRange": [
+      1.2,
+      2.6
+    ],
+    "triangleRange": [
+      3500,
+      5500
+    ],
+    "maxJoints": 128,
+    "maxTextureEdge": 512
+  },
+  "bounds": {
+    "min": [
+      -0.6457,
+      0.0,
+      -0.1492
+    ],
+    "max": [
+      0.6457,
+      1.4885,
+      0.1545
+    ]
+  },
+  "idleBounds": {
+    "minY": -0.0,
+    "maxY": 1.4959,
+    "height": 1.4959
+  },
+  "proportions": {
+    "headScale": 1.18,
+    "legScale": 0.85,
+    "headTiltDeg": 12.0,
+    "femalePreset": "A",
+    "femaleHeight": {
+      "preset": "A",
+      "heightScale": 1.021089,
+      "relativeHeight": 0.93,
+      "maleReferenceHeight": 1.6247,
+      "restHeightBefore": 1.479764,
+      "restHeightAfter": 1.510971
+    }
+  },
+  "skinSrgb": {
+    "face": [
+      244,
+      214,
+      199
+    ],
+    "hands": [
+      245,
+      221,
+      205
+    ]
+  },
+  "toonBake": {
+    "enabled": true,
+    "smoothBlur": 56,
+    "smoothBlend": 0.45,
+    "foldDark": 0.9,
+    "foldLight": 0.12,
+    "clothTint": [
+      0.76,
+      0.72,
+      0.78
+    ],
+    "skinTint": [
+      0.88,
+      0.74,
+      0.7
+    ],
+    "lightDirBlender": [
+      -0.35,
+      -0.5,
+      0.8
+    ],
+    "darkenMul": [
+      0.35,
+      0.28,
+      0.28
+    ],
+    "parts": [
+      "part_face",
+      "part_hair",
+      "part_hair_back",
+      "part_jacket",
+      "part_jacket_trim",
+      "part_pants",
+      "part_shirt",
+      "part_shoes",
+      "part_skin",
+      "part_tie"
+    ],
+    "note": "Look-A toon finish baked into the embedded textures: cel-smoothed cloth/hair albedo + vertex AO and 2-band top-left cel tint + upper-crown hair shine + darkened brows/lashes/eyelines."
+  }
+}

@@ -4329,118 +4329,6 @@
       "w": 64,
       "h": 64
     },
-    "assets/icons/common/agate.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/arrow.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/bash.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/bolt.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/bone.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/book.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/boot.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/bow.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/charge.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/clock.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/close.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/dagger.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/dice.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/eye.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/heart.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/ice.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/leaf.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/menu.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/mirror.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/poison.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/rotate_l.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/rotate_r.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/scroll.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/shadow.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/skull.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/staff.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/sword.png": {
-      "w": 32,
-      "h": 32
-    },
-    "assets/icons/common/trophy.png": {
-      "w": 32,
-      "h": 32
-    },
     "assets/icons/elements/earth.png": {
       "w": 64,
       "h": 64
@@ -5061,6 +4949,22 @@
       "w": 32,
       "h": 32
     },
+    "assets/icons/loot/q_burial_wrap.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/loot/q_ember_scale.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/loot/q_meadow_win.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/loot/q_vault_key.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/loot/quest_brass_lamp.png": {
       "w": 32,
       "h": 32
@@ -5352,6 +5256,10 @@
     "assets/icons/loot/tool_bronze_rod.png": {
       "w": 32,
       "h": 32
+    },
+    "assets/icons/loot/tool_canoe.png": {
+      "w": 64,
+      "h": 64
     },
     "assets/icons/loot/tool_iron_axe.png": {
       "w": 32,
@@ -6053,11 +5961,31 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/arrow_right.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/bag.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/block.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/board_all.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/board_view.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/bolt.png": {
+      "w": 32,
+      "h": 32
+    },
+    "assets/icons/menu/bow.png": {
       "w": 64,
       "h": 64
     },
@@ -6093,11 +6021,35 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/chevron.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/clock.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/close.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/credits.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/dagger.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/dice.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/done.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/dot.png": {
       "w": 64,
       "h": 64
     },
@@ -6125,11 +6077,35 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/hair.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/heart.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/help.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/hide.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/impact.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/info.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/leaf.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/leave.png": {
       "w": 64,
       "h": 64
     },
@@ -6153,11 +6129,31 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/more.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/noise.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/outfit.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/palette.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/party_invite.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/pin.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/play.png": {
       "w": 64,
       "h": 64
     },
@@ -6182,6 +6178,18 @@
       "h": 64
     },
     "assets/icons/menu/report.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/reset.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/ribbon.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/scroll.png": {
       "w": 64,
       "h": 64
     },
@@ -6213,6 +6221,10 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/skull.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/sound_off.png": {
       "w": 64,
       "h": 64
@@ -6225,11 +6237,27 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/staff.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/star.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/stats.png": {
       "w": 64,
       "h": 64
     },
     "assets/icons/menu/storage_shelves.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/sunscar_mark.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/sword.png": {
       "w": 64,
       "h": 64
     },
@@ -6385,11 +6413,35 @@
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/todo.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/traits.png": {
       "w": 64,
       "h": 64
     },
+    "assets/icons/menu/trash.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/trophy.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/turn_left.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/turn_right.png": {
+      "w": 64,
+      "h": 64
+    },
     "assets/icons/menu/unblock.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/update.png": {
       "w": 64,
       "h": 64
     },
@@ -6398,6 +6450,10 @@
       "h": 64
     },
     "assets/icons/menu/view_scene.png": {
+      "w": 64,
+      "h": 64
+    },
+    "assets/icons/menu/warning.png": {
       "w": 64,
       "h": 64
     },

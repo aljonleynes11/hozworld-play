@@ -167,6 +167,29 @@
       }, true);
     });
   </script>
-  <script src="flutter_bootstrap.js?v=2a6c64428-1230-200000" async></script>
+  <script id="ios-page-scale">
+    // iOS Safari zooms the page in when a text box under 16 px takes focus
+    // (16 / 15 = 1.067 for the login name box) and leaves it zoomed, cutting
+    // off the right and bottom of the game. Flutter 3.50 replaces the page's
+    // viewport tag with its own (maximum-scale=5.0), so on iOS only put
+    // maximum-scale=1.0 back on whatever viewport tag <head> gets. A pinch
+    // still zooms; Android and desktop keep Flutter's own tag.
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) ||
+        ((navigator.platform || '') === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (!ios) return;
+      var want = 'width=device-width, initial-scale=1.0, maximum-scale=1.0';
+      function lock() {
+        var tags = document.head.querySelectorAll('meta[name="viewport"]');
+        for (var i = 0; i < tags.length; i++) {
+          if (tags[i].getAttribute('content') !== want) tags[i].setAttribute('content', want);
+        }
+      }
+      lock();
+      new MutationObserver(lock).observe(document.head, { childList: true });
+    })();
+  </script>
+  <script src="flutter_bootstrap.js?v=569c6bead-0101-182726" async></script>
 </body>
 </html>
